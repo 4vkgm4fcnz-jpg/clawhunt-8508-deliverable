@@ -1,0 +1,323 @@
+/* 浔川大学附属医院 · 预约挂号模拟系统 —— 基础样式（只允许使用 tokens.css 的变量，禁止字面色值） */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--xc-font-sans);
+  font-size: var(--xc-font-size-body);
+  line-height: var(--xc-font-line-body);
+  color: var(--xc-color-ink);
+  background: var(--xc-color-bg);
+}
+
+h1, h2, h3, p, dl, dd, ul, ol {
+  margin: 0;
+}
+
+ul, ol {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: var(--xc-color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--xc-color-primary-strong);
+  text-decoration: underline;
+}
+
+button, input, select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+img, svg {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 2px solid var(--xc-color-primary);
+  outline-offset: 2px;
+}
+
+.container {
+  width: min(1200px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.container--narrow {
+  width: min(960px, calc(100% - 48px));
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  padding: var(--xc-space-2) var(--xc-space-4);
+  background: var(--xc-color-primary);
+  color: var(--xc-color-surface);
+  border-radius: 0 0 var(--xc-radius-sm) 0;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+/* 顶部数据说明条 */
+.banner {
+  background: var(--xc-color-surface-alt);
+  border-bottom: 1px solid var(--xc-color-border);
+  font-size: var(--xc-font-size-small);
+  color: var(--xc-color-ink-muted);
+}
+
+.banner__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--xc-space-3);
+  min-height: 36px;
+  padding-block: var(--xc-space-1);
+}
+
+.banner__badge {
+  color: var(--xc-color-primary-strong);
+  font-weight: 600;
+}
+
+.banner__clock {
+  font-family: var(--xc-font-mono);
+  font-size: var(--xc-font-size-small);
+  white-space: nowrap;
+}
+
+/* 站点头 */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--xc-color-surface);
+  border-bottom: 1px solid var(--xc-color-border);
+  box-shadow: var(--xc-shadow-card);
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--xc-space-5);
+  min-height: 64px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--xc-space-3);
+  color: var(--xc-color-ink);
+}
+
+.brand:hover {
+  color: var(--xc-color-ink);
+  text-decoration: none;
+}
+
+.brand__mark {
+  color: var(--xc-color-primary);
+  flex: none;
+}
+
+.brand__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.brand__name {
+  font-size: var(--xc-font-size-h2);
+  letter-spacing: 0.02em;
+}
+
+.brand__sub {
+  font-size: var(--xc-font-size-small);
+  color: var(--xc-color-ink-muted);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: var(--xc-space-2);
+}
+
+.nav a {
+  display: inline-block;
+  padding: var(--xc-space-2) var(--xc-space-3);
+  border-radius: var(--xc-radius-pill);
+  color: var(--xc-color-ink);
+  white-space: nowrap;
+  transition: background var(--xc-motion-fast), color var(--xc-motion-fast);
+}
+
+.nav a:hover {
+  background: var(--xc-color-surface-alt);
+  color: var(--xc-color-primary-strong);
+  text-decoration: none;
+}
+
+.nav a[aria-current="page"] {
+  background: var(--xc-color-primary);
+  color: var(--xc-color-surface);
+  font-weight: 600;
+}
+
+main {
+  display: block;
+  min-height: 68vh;
+  padding-bottom: var(--xc-space-8);
+}
+
+main:focus {
+  outline: none;
+}
+
+.view {
+  padding-top: var(--xc-space-6);
+}
+
+.view[hidden] {
+  display: none;
+}
+
+.h1 {
+  font-size: var(--xc-font-size-h1);
+  line-height: 1.3;
+  font-weight: 700;
+  margin-bottom: var(--xc-space-4);
+}
+
+.h2 {
+  font-size: var(--xc-font-size-h2);
+  line-height: 1.35;
+  font-weight: 700;
+  margin-bottom: var(--xc-space-3);
+}
+
+.h1:focus {
+  outline: none;
+}
+
+.lead {
+  color: var(--xc-color-ink-muted);
+  max-width: 72ch;
+  margin-bottom: var(--xc-space-5);
+}
+
+.note {
+  color: var(--xc-color-ink-muted);
+  font-size: var(--xc-font-size-small);
+}
+
+.hint {
+  color: var(--xc-color-ink-muted);
+  font-size: var(--xc-font-size-small);
+  margin-bottom: var(--xc-space-4);
+}
+
+.empty {
+  padding: var(--xc-space-7) var(--xc-space-4);
+  text-align: center;
+  color: var(--xc-color-ink-muted);
+  background: var(--xc-color-surface);
+  border: 1px dashed var(--xc-color-border);
+  border-radius: var(--xc-radius-md);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: var(--xc-space-3);
+  flex-wrap: wrap;
+}
+
+.row--end {
+  justify-content: flex-end;
+}
+
+.site-footer {
+  border-top: 1px solid var(--xc-color-border);
+  background: var(--xc-color-surface);
+  color: var(--xc-color-ink-muted);
+  font-size: var(--xc-font-size-small);
+}
+
+.site-footer__inner {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--xc-space-3);
+  flex-wrap: wrap;
+  padding-block: var(--xc-space-5);
+}
+
+/* 响应式：平板与手机 */
+@media (max-width: 1023px) {
+  .site-header__inner {
+    flex-wrap: wrap;
+    gap: var(--xc-space-2);
+    padding-block: var(--xc-space-2);
+  }
+}
+
+@media (max-width: 639px) {
+  .container,
+  .container--narrow {
+    width: calc(100% - 32px);
+  }
+
+  .site-header__inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .site-header__inner > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .nav {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    overflow-x: auto;
+    padding-bottom: var(--xc-space-1);
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .banner__inner {
+    flex-wrap: wrap;
+  }
+
+  .h1 {
+    font-size: var(--xc-font-size-h2);
+  }
+}

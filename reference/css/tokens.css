@@ -1,0 +1,47 @@
+/* 浔川大学附属医院 · 预约挂号模拟系统 —— 设计令牌（唯一来源）
+   与 assets/tokens/tokens.json 中 36 项一一对应：color 12 + font 8 + space 8 + radius 4 + shadow 2 + motion 2 = 36。
+   除本文件外，其他样式表与 HTML 禁止出现字面色值（verify.py 强制检查）。 */
+:root {
+  /* color */
+  --xc-color-bg: #F3F6FA;
+  --xc-color-surface: #FFFFFF;
+  --xc-color-surface-alt: #EAF1F8;
+  --xc-color-ink: #17263A;
+  --xc-color-ink-muted: #5A6B80;
+  --xc-color-primary: #1D6FB8;
+  --xc-color-primary-strong: #14538C;
+  --xc-color-accent: #0C7A6B;
+  --xc-color-border: #D5DEE9;
+  --xc-color-success: #1E7F4F;
+  --xc-color-danger: #C0392B;
+  --xc-color-warning: #9A5B00;
+  /* font */
+  --xc-font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  --xc-font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --xc-font-size-display: 30px;
+  --xc-font-size-h1: 24px;
+  --xc-font-size-h2: 19px;
+  --xc-font-size-body: 15px;
+  --xc-font-size-small: 13px;
+  --xc-font-line-body: 1.65;
+  /* space */
+  --xc-space-1: 4px;
+  --xc-space-2: 8px;
+  --xc-space-3: 12px;
+  --xc-space-4: 16px;
+  --xc-space-5: 20px;
+  --xc-space-6: 24px;
+  --xc-space-7: 32px;
+  --xc-space-8: 40px;
+  /* radius */
+  --xc-radius-sm: 6px;
+  --xc-radius-md: 10px;
+  --xc-radius-lg: 16px;
+  --xc-radius-pill: 999px;
+  /* shadow */
+  --xc-shadow-card: 0 1px 3px rgba(23, 38, 58, 0.08);
+  --xc-shadow-hover: 0 8px 20px rgba(23, 38, 58, 0.14);
+  /* motion */
+  --xc-motion-fast: 120ms;
+  --xc-motion-base: 200ms;
+}
