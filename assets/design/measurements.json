@@ -1,0 +1,849 @@
+{
+ "meta": {
+  "project": "浔川大学附属医院预约挂号模拟系统（Visual Coding 虚构题包）",
+  "measured_at": "2026-12-26",
+  "env": "macOS 26 / Apple M1 / Chrome 158（DPR=1）/ Node v22.23.4 / Python 3.13.12",
+  "method": "reference/ 在本地 http://127.0.0.1:8518 运行时 getBoundingClientRect() 与 getComputedStyle() 实测；坐标均为文档绝对坐标（y 含 scrollY），取整到 px，容忍误差 ±2px。",
+  "clock_fixed": "测试注入模拟时钟 2026-12-26 21:26（周六）；?reset=1 重置为种子数据"
+ },
+ "artboards": [
+  {
+   "file": "assets/design/wireframes/desktop-1440-home.svg",
+   "type": "wireframe",
+   "w": 1440,
+   "h": 1800,
+   "note": "首页手绘线框（低保真）"
+  },
+  {
+   "file": "assets/design/wireframes/desktop-1440-slot.svg",
+   "type": "wireframe",
+   "w": 1440,
+   "h": 1960,
+   "note": "号源页手绘线框（含四态放大与候补补位序）"
+  },
+  {
+   "file": "assets/design/wireframes/desktop-1440-confirm.svg",
+   "type": "wireframe",
+   "w": 1440,
+   "h": 1600,
+   "note": "确认页/成功态/错误态手绘线框"
+  },
+  {
+   "file": "assets/design/wireframes/mobile-390-slot.svg",
+   "type": "wireframe",
+   "w": 390,
+   "h": 1500,
+   "note": "移动端号源页手绘线框"
+  },
+  {
+   "file": "assets/design/screens/desktop-1440-home.png",
+   "type": "screenshot",
+   "w": 1440,
+   "h": 4673,
+   "note": "首页默认态整页（48 医生，3 列 16 行）"
+  },
+  {
+   "file": "assets/design/screens/desktop-1440-slot.png",
+   "type": "screenshot",
+   "w": 1440,
+   "h": 840,
+   "note": "号源页 D001 2026-12-28 上午（8 个可约号）"
+  },
+  {
+   "file": "assets/design/screens/desktop-1440-slot-full-waitlist.png",
+   "type": "screenshot",
+   "w": 1440,
+   "h": 840,
+   "note": "号源页满号态（8 已满 + 候补条出现）"
+  },
+  {
+   "file": "assets/design/screens/desktop-1440-confirm.png",
+   "type": "screenshot",
+   "w": 1440,
+   "h": 840,
+   "note": "确认预约页"
+  },
+  {
+   "file": "assets/design/screens/desktop-1440-success.png",
+   "type": "screenshot",
+   "w": 1440,
+   "h": 923,
+   "note": "确认页提交成功态（YY202612260001）"
+  },
+  {
+   "file": "assets/design/screens/desktop-1440-appointments.png",
+   "type": "screenshot",
+   "w": 1440,
+   "h": 2041,
+   "note": "我的预约（含退号/改约按钮与截止提示）"
+  },
+  {
+   "file": "assets/design/screens/desktop-1440-stats.png",
+   "type": "screenshot",
+   "w": 1440,
+   "h": 1042,
+   "note": "统计对账（号源 1536/停诊 32/可放号 1504）"
+  },
+  {
+   "file": "assets/design/screens/mobile-390-home.png",
+   "type": "screenshot",
+   "w": 390,
+   "h": 844,
+   "note": "移动端首页首屏（scrollWidth=390）"
+  },
+  {
+   "file": "assets/design/screens/mobile-390-slot.png",
+   "type": "screenshot",
+   "w": 390,
+   "h": 1171,
+   "note": "移动端号源页（2 列号序按钮）"
+  }
+ ],
+ "grid": {
+  "desktop": {
+   "vw": 1440,
+   "container": {
+    "x": 120,
+    "w": 1200
+   },
+   "doctor_cols": 3,
+   "card": {
+    "w": 304,
+    "h": 220
+   },
+   "gap": 24,
+   "card_x": [
+    120,
+    448,
+    776
+   ],
+   "card_y": [
+    691,
+    935
+   ],
+   "slot_layout": {
+    "main_w": 936,
+    "rail_w": 240,
+    "gap": 24,
+    "slot_cols": 4,
+    "slot_btn": {
+     "w": 225,
+     "h": 84
+    },
+    "slot_gap": 12
+   },
+   "confirm_narrow": {
+    "w": 960,
+    "x": 240,
+    "cards": [
+     {
+      "x": 240,
+      "w": 470
+     },
+     {
+      "x": 730,
+      "w": 470
+     }
+    ],
+    "gap": 20
+   },
+   "breakpoints": [
+    1279,
+    1023,
+    639
+   ]
+  },
+  "mobile": {
+   "vw": 390,
+   "container": {
+    "x": 16,
+    "w": 358
+   },
+   "doctor_cols": 1,
+   "card": {
+    "w": 358,
+    "h": 220
+   },
+   "slot_cols": 2,
+   "slot_btn": {
+    "w": 173,
+    "h": 84
+   },
+   "date_tab": {
+    "w": 48,
+    "h": 58
+   },
+   "scrollW": 390,
+   "rail_hidden": true
+  }
+ },
+ "home_1440": {
+  "docH": 4673,
+  "scrollW": 1440,
+  "banner": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 37
+  },
+  "header": {
+   "x": 0,
+   "y": 37,
+   "w": 1440,
+   "h": 65
+  },
+  "nav": {
+   "x": 883,
+   "y": 49,
+   "w": 437,
+   "h": 41
+  },
+  "container": {
+   "x": 120,
+   "y": 126,
+   "w": 1200,
+   "h": 4445
+  },
+  "hero": {
+   "x": 120,
+   "y": 126,
+   "w": 1200,
+   "h": 314
+  },
+  "hero_title": {
+   "x": 120,
+   "y": 317,
+   "w": 960,
+   "h": 38
+  },
+  "hero_sub": {
+   "x": 120,
+   "y": 367,
+   "w": 690,
+   "h": 50
+  },
+  "hero_rail": {
+   "x": 1104,
+   "y": 158,
+   "w": 216,
+   "h": 258
+  },
+  "filters": {
+   "x": 120,
+   "y": 440,
+   "w": 1200,
+   "h": 202
+  },
+  "doctor_grid": {
+   "x": 120,
+   "y": 691,
+   "w": 1200,
+   "h": 3880
+  },
+  "cards_first6": [
+   {
+    "x": 120,
+    "y": 691,
+    "w": 304,
+    "h": 220
+   },
+   {
+    "x": 448,
+    "y": 691,
+    "w": 304,
+    "h": 220
+   },
+   {
+    "x": 776,
+    "y": 691,
+    "w": 304,
+    "h": 220
+   },
+   {
+    "x": 120,
+    "y": 935,
+    "w": 304,
+    "h": 220
+   },
+   {
+    "x": 448,
+    "y": 935,
+    "w": 304,
+    "h": 220
+   },
+   {
+    "x": 776,
+    "y": 935,
+    "w": 304,
+    "h": 220
+   }
+  ],
+  "card_name": {
+   "x": 141,
+   "y": 712,
+   "w": 57,
+   "h": 25
+  },
+  "card_btn": {
+   "x": 317,
+   "y": 856,
+   "w": 86,
+   "h": 34
+  },
+  "footer": {
+   "x": 0,
+   "y": 4611,
+   "w": 1440,
+   "h": 62
+  },
+  "font_sizes": {
+   "hero_title": "30px",
+   "card_name": "19px",
+   "body": "15px"
+  },
+  "counts": {
+   "doctors": 48,
+   "cards_rows": 16
+  }
+ },
+ "slot_1440": {
+  "docH_min": "900（内容 < 视口，documentElement.scrollHeight = 视口高）",
+  "scrollW": 1440,
+  "doctor_banner": {
+   "x": 120,
+   "y": 209,
+   "w": 936,
+   "h": 65
+  },
+  "date_tabs": {
+   "x": 120,
+   "y": 290,
+   "w": 936,
+   "h": 71,
+   "count": 7,
+   "each": {
+    "w": 127,
+    "h": 71
+   },
+   "first_x": 120,
+   "dx": [
+    0,
+    135,
+    270,
+    405,
+    539,
+    674,
+    809
+   ]
+  },
+  "half_seg": {
+   "x": 120,
+   "y": 378,
+   "w": 246,
+   "h": 41
+  },
+  "half_summary": {
+   "x": 710,
+   "y": 388,
+   "w": 346,
+   "h": 21
+  },
+  "slot_grid": {
+   "x": 120,
+   "y": 431,
+   "w": 936,
+   "h": 180
+  },
+  "slot_btns": [
+   {
+    "x": 120,
+    "y": 431,
+    "w": 225,
+    "h": 84
+   },
+   {
+    "x": 357,
+    "y": 431,
+    "w": 225,
+    "h": 84
+   },
+   {
+    "x": 594,
+    "y": 431,
+    "w": 225,
+    "h": 84
+   },
+   {
+    "x": 831,
+    "y": 431,
+    "w": 225,
+    "h": 84
+   },
+   {
+    "x": 120,
+    "y": 527,
+    "w": 225,
+    "h": 84
+   },
+   {
+    "x": 357,
+    "y": 527,
+    "w": 225,
+    "h": 84
+   },
+   {
+    "x": 594,
+    "y": 527,
+    "w": 225,
+    "h": 84
+   },
+   {
+    "x": 831,
+    "y": 527,
+    "w": 225,
+    "h": 84
+   }
+  ],
+  "rail": {
+   "x": 1080,
+   "y": 162,
+   "w": 240,
+   "h": 287
+  },
+  "waitlist_bar": {
+   "x": 120,
+   "y": 627,
+   "w": 936,
+   "h": 21
+  },
+  "font_sizes": {
+   "h1": "24px",
+   "slot_time": "19px"
+  }
+ },
+ "confirm_1440": {
+  "docH_min": "900",
+  "narrow": {
+   "x": 240,
+   "y": 162,
+   "w": 960,
+   "h": 31
+  },
+  "grid": {
+   "x": 240,
+   "y": 209,
+   "w": 960,
+   "h": 357
+  },
+  "cards": [
+   {
+    "x": 240,
+    "y": 209,
+    "w": 470,
+    "h": 251
+   },
+   {
+    "x": 730,
+    "y": 209,
+    "w": 470,
+    "h": 357
+   }
+  ],
+  "patient_select": {
+   "x": 751,
+   "y": 256,
+   "w": 428,
+   "h": 41
+  },
+  "notice": {
+   "x": 751,
+   "y": 396,
+   "w": 428,
+   "h": 98
+  },
+  "submit": {
+   "x": 751,
+   "y": 505,
+   "w": 428,
+   "h": 40
+  }
+ },
+ "mobile_home_390": {
+  "vw": 390,
+  "docH": 12775,
+  "scrollW": 390,
+  "banner": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 64
+  },
+  "header": {
+   "x": 0,
+   "y": 64,
+   "w": 390,
+   "h": 110
+  },
+  "nav": {
+   "x": 16,
+   "y": 120,
+   "w": 358,
+   "h": 45
+  },
+  "container": {
+   "x": 16,
+   "y": 198,
+   "w": 358,
+   "h": 12420
+  },
+  "hero": {
+   "x": 16,
+   "y": 198,
+   "w": 358,
+   "h": 223
+  },
+  "hero_title": {
+   "x": 16,
+   "y": 269,
+   "w": 358,
+   "h": 75
+  },
+  "hero_sub": {
+   "x": 16,
+   "y": 356,
+   "w": 358,
+   "h": 50
+  },
+  "hero_rail_hidden": true,
+  "filters": {
+   "x": 16,
+   "y": 421,
+   "w": 358,
+   "h": 459
+  },
+  "doctor_grid": {
+   "x": 16,
+   "y": 930,
+   "w": 358,
+   "h": 11688
+  },
+  "cards_first3": [
+   {
+    "x": 16,
+    "y": 930,
+    "w": 358,
+    "h": 220
+   },
+   {
+    "x": 16,
+    "y": 1174,
+    "w": 358,
+    "h": 220
+   },
+   {
+    "x": 16,
+    "y": 1418,
+    "w": 358,
+    "h": 220
+   }
+  ],
+  "card_btn": {
+   "x": 267,
+   "y": 1095,
+   "w": 86,
+   "h": 34
+  },
+  "footer": {
+   "x": 0,
+   "y": 12658,
+   "w": 390,
+   "h": 117
+  }
+ },
+ "mobile_slot_390": {
+  "vw": 390,
+  "scrollW": 390,
+  "docH": 1171,
+  "doctor_banner": {
+   "x": 16,
+   "y": 274,
+   "w": 358,
+   "h": 132
+  },
+  "date_tab": {
+   "x": 16,
+   "y": 423,
+   "w": 48,
+   "h": 58
+  },
+  "half_seg": {
+   "x": 16,
+   "y": 497,
+   "w": 358,
+   "h": 41
+  },
+  "slot_grid": {
+   "x": 16,
+   "y": 583,
+   "w": 358,
+   "h": 372
+  },
+  "slot_btns_first2": [
+   {
+    "x": 16,
+    "y": 583,
+    "w": 173,
+    "h": 84
+   },
+   {
+    "x": 201,
+    "y": 583,
+    "w": 173,
+    "h": 84
+   }
+  ],
+  "rail_hidden": true
+ },
+ "expected_counts": {
+  "majors": 4,
+  "subs": 12,
+  "doctors": 48,
+  "titles": {
+   "主任医师": 12,
+   "副主任医师": 24,
+   "主治医师": 12
+  },
+  "fees_yuan": {
+   "主任医师": 50,
+   "副主任医师": 30,
+   "主治医师": 15
+  },
+  "slots_per_halfday": 8,
+  "normal_per_halfday": 6,
+  "addon_per_halfday": 2,
+  "halfdays_per_week_per_doctor": 4,
+  "slots_total": 1536,
+  "suspended_slots": 32,
+  "bookable_slots": 1504,
+  "bookable_by_title": {
+   "主任医师": 368,
+   "副主任医师": 752,
+   "主治医师": 384
+  },
+  "bookable_by_half": {
+   "am": 936,
+   "pm": 568
+  },
+  "bookable_by_major": {
+   "M1": 376,
+   "M2": 376,
+   "M3": 376,
+   "M4": 376
+  },
+  "patients_sample": 6,
+  "error_codes": 21,
+  "tokens": 36
+ },
+ "contrast": {
+  "standard": "WCAG 2.1 相对亮度公式 (L1+0.05)/(L2+0.05)",
+  "pairs": 20,
+  "min": 4.59,
+  "min_pair": "color.primary on color.surface-alt",
+  "all_aa": true,
+  "results": [
+   {
+    "fg": "color.ink",
+    "bg": "color.surface",
+    "fg_hex": "#17263A",
+    "bg_hex": "#FFFFFF",
+    "ratio": 15.28,
+    "aa": true,
+    "aaa": true
+   },
+   {
+    "fg": "color.ink",
+    "bg": "color.bg",
+    "fg_hex": "#17263A",
+    "bg_hex": "#F3F6FA",
+    "ratio": 14.09,
+    "aa": true,
+    "aaa": true
+   },
+   {
+    "fg": "color.ink",
+    "bg": "color.surface-alt",
+    "fg_hex": "#17263A",
+    "bg_hex": "#EAF1F8",
+    "ratio": 13.41,
+    "aa": true,
+    "aaa": true
+   },
+   {
+    "fg": "color.ink-muted",
+    "bg": "color.surface",
+    "fg_hex": "#5A6B80",
+    "bg_hex": "#FFFFFF",
+    "ratio": 5.46,
+    "aa": true,
+    "aaa": false
+   },
+   {
+    "fg": "color.ink-muted",
+    "bg": "color.bg",
+    "fg_hex": "#5A6B80",
+    "bg_hex": "#F3F6FA",
+    "ratio": 5.03,
+    "aa": true,
+    "aaa": false
+   },
+   {
+    "fg": "color.ink-muted",
+    "bg": "color.surface-alt",
+    "fg_hex": "#5A6B80",
+    "bg_hex": "#EAF1F8",
+    "ratio": 4.79,
+    "aa": true,
+    "aaa": false
+   },
+   {
+    "fg": "color.primary",
+    "bg": "color.surface",
+    "fg_hex": "#1D6FB8",
+    "bg_hex": "#FFFFFF",
+    "ratio": 5.23,
+    "aa": true,
+    "aaa": false
+   },
+   {
+    "fg": "color.primary",
+    "bg": "color.bg",
+    "fg_hex": "#1D6FB8",
+    "bg_hex": "#F3F6FA",
+    "ratio": 4.82,
+    "aa": true,
+    "aaa": false
+   },
+   {
+    "fg": "color.primary",
+    "bg": "color.surface-alt",
+    "fg_hex": "#1D6FB8",
+    "bg_hex": "#EAF1F8",
+    "ratio": 4.59,
+    "aa": true,
+    "aaa": false
+   },
+   {
+    "fg": "color.surface",
+    "bg": "color.primary",
+    "fg_hex": "#FFFFFF",
+    "bg_hex": "#1D6FB8",
+    "ratio": 5.23,
+    "aa": true,
+    "aaa": false
+   },
+   {
+    "fg": "color.surface",
+    "bg": "color.primary-strong",
+    "fg_hex": "#FFFFFF",
+    "bg_hex": "#14538C",
+    "ratio": 7.94,
+    "aa": true,
+    "aaa": true
+   },
+   {
+    "fg": "color.accent",
+    "bg": "color.surface",
+    "fg_hex": "#0C7A6B",
+    "bg_hex": "#FFFFFF",
+    "ratio": 5.23,
+    "aa": true,
+    "aaa": false
+   },
+   {
+    "fg": "color.surface",
+    "bg": "color.accent",
+    "fg_hex": "#FFFFFF",
+    "bg_hex": "#0C7A6B",
+    "ratio": 5.23,
+    "aa": true,
+    "aaa": false
+   },
+   {
+    "fg": "color.success",
+    "bg": "color.surface",
+    "fg_hex": "#1E7F4F",
+    "bg_hex": "#FFFFFF",
+    "ratio": 5.0,
+    "aa": true,
+    "aaa": false
+   },
+   {
+    "fg": "color.danger",
+    "bg": "color.surface",
+    "fg_hex": "#C0392B",
+    "bg_hex": "#FFFFFF",
+    "ratio": 5.44,
+    "aa": true,
+    "aaa": false
+   },
+   {
+    "fg": "color.warning",
+    "bg": "color.surface",
+    "fg_hex": "#9A5B00",
+    "bg_hex": "#FFFFFF",
+    "ratio": 5.43,
+    "aa": true,
+    "aaa": false
+   },
+   {
+    "fg": "color.surface",
+    "bg": "color.success",
+    "fg_hex": "#FFFFFF",
+    "bg_hex": "#1E7F4F",
+    "ratio": 5.0,
+    "aa": true,
+    "aaa": false
+   },
+   {
+    "fg": "color.surface",
+    "bg": "color.danger",
+    "fg_hex": "#FFFFFF",
+    "bg_hex": "#C0392B",
+    "ratio": 5.44,
+    "aa": true,
+    "aaa": false
+   },
+   {
+    "fg": "color.primary-strong",
+    "bg": "color.surface",
+    "fg_hex": "#14538C",
+    "bg_hex": "#FFFFFF",
+    "ratio": 7.94,
+    "aa": true,
+    "aaa": true
+   },
+   {
+    "fg": "color.primary-strong",
+    "bg": "color.surface-alt",
+    "fg_hex": "#14538C",
+    "bg_hex": "#EAF1F8",
+    "ratio": 6.97,
+    "aa": true,
+    "aaa": false
+   }
+  ]
+ },
+ "runtime": {
+  "external_requests": 0,
+  "console_errors": 0,
+  "exceptions": 0,
+  "unit_tests": {
+   "files": 6,
+   "tests": 40,
+   "pass": 40,
+   "fail": 0
+  },
+  "storage_key": "xunchuan.yy.v1",
+  "zip_files": null
+ }
+}
