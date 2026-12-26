@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>浔川大学附属医院 · 预约挂号模拟系统（虚构数据）</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主内容</a>
+
+  <div class="banner" role="note" aria-label="数据说明">
+    <div class="container banner__inner">
+      <span class="banner__badge">虚构数据 · 仅用于教学与评测</span>
+      <span class="banner__clock">模拟时间：<time id="clock">—</time></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#/home" aria-label="浔川大学附属医院预约挂号模拟系统 首页">
+        <svg class="brand__mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false">
+          <rect x="2" y="2" width="28" height="28" rx="8" fill="none" stroke="currentColor" stroke-width="2"></rect>
+          <path d="M16 8v16M8 16h16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+        </svg>
+        <span class="brand__text">
+          <strong class="brand__name">浔川大学附属医院</strong>
+          <span class="brand__sub">预约挂号模拟系统</span>
+        </span>
+      </a>
+      <nav id="nav" class="nav" aria-label="主导航">
+        <a href="#/home" data-nav="home">预约挂号</a>
+        <a href="#/appointments" data-nav="appointments">我的预约</a>
+        <a href="#/waitlist" data-nav="waitlist">候补队列</a>
+        <a href="#/stats" data-nav="stats">统计对账</a>
+        <a href="#/patients" data-nav="patients">就诊人</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ============================== 首页 · 医生筛选 ============================== -->
+    <section id="view-home" class="view" hidden aria-labelledby="home-title">
+      <div class="container">
+        <div class="hero">
+          <div class="hero__copy">
+            <p class="eyebrow">放号窗口 <span id="window-range">—</span></p>
+            <h1 id="home-title" class="hero__title" tabindex="-1">按科室与出诊日，选一位医生看号</h1>
+            <p class="hero__sub">放号窗口为今天起 7 天；每个出诊半天 8 个号序（6 个普通号 + 2 个加号）；当日 07:30 后当日号停约。</p>
+          </div>
+          <aside class="hero__rail" aria-label="放号规则速览">
+            <p class="rail-card"><span class="rail-card__num">8</span>每个出诊半天号序（6 普通 + 2 加号）</p>
+            <p class="rail-card"><span class="rail-card__num">07:30</span>当日号停约时刻</p>
+            <p class="rail-card"><span class="rail-card__num">16:00</span>就诊日前 1 天退号截止</p>
+          </aside>
+        </div>
+
+        <div class="filters" role="search" aria-label="医生筛选">
+          <div class="filter-row">
+            <span class="filter-label" id="label-major">大科</span>
+            <div id="filter-major" class="chips" role="group" aria-labelledby="label-major"></div>
+          </div>
+          <div class="filter-row">
+            <span class="filter-label" id="label-sub">亚科</span>
+            <div id="filter-sub" class="chips" role="group" aria-labelledby="label-sub"></div>
+          </div>
+          <div class="filter-row filter-row--controls">
+            <label class="field-inline" for="filter-title">职称
+              <select id="filter-title" name="title"></select>
+            </label>
+            <label class="field-inline" for="filter-date">出诊日
+              <select id="filter-date" name="date"></select>
+            </label>
+            <label class="check" for="only-available">
+              <input type="checkbox" id="only-available" name="only-available">
+              <span>只看有号</span>
+            </label>
+          </div>
+        </div>
+
+        <p id="result-count" class="result-count" aria-live="polite"></p>
+        <div id="doctor-grid" class="doctor-grid"></div>
+        <p id="home-empty" class="empty" hidden>没有符合条件的医生，请放宽筛选条件。</p>
+      </div>
+    </section>
+
+    <!-- ============================== 号源页 ============================== -->
+    <section id="view-slot" class="view" hidden aria-labelledby="slot-title">
+      <div class="container">
+        <a class="backlink" href="#/home">← 返回医生列表</a>
+        <div id="reschedule-banner" class="alert alert--warn" hidden></div>
+        <div class="slot-layout">
+          <div class="slot-main">
+            <h1 id="slot-title" class="h1" tabindex="-1">选择日期、半天与号序</h1>
+            <div id="slot-doctor" class="doctor-banner"></div>
+            <div id="slot-date-tabs" class="date-tabs" role="tablist" aria-label="选择就诊日期"></div>
+            <div class="slot-toolbar">
+              <div id="slot-half-tabs" class="segmented" role="tablist" aria-label="选择半天"></div>
+              <p id="half-summary" class="half-summary" aria-live="polite"></p>
+            </div>
+            <div id="slot-grid" class="slot-grid" role="group" aria-label="号序列表"></div>
+            <p id="slot-daynote" class="note" hidden></p>
+            <div id="waitlist-bar" class="waitlist-bar" aria-live="polite"></div>
+          </div>
+          <aside class="slot-rail card" aria-label="号源状态图例">
+            <h2 class="h2">号源状态</h2>
+            <ul class="legend">
+              <li><span class="legend__dot legend__dot--available"></span>可约：点击进入确认页</li>
+              <li><span class="legend__dot legend__dot--full"></span>已满：可加入候补（半天全满时）</li>
+              <li><span class="legend__dot legend__dot--suspended"></span>停诊：该半天医生停诊</li>
+              <li><span class="legend__dot legend__dot--expired"></span>已过时：当日 07:30 后或已过时刻</li>
+            </ul>
+            <p class="note">带「加」角标的为加号（每半天 2 个，位于号序末尾）。</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== 确认页 ============================== -->
+    <section id="view-confirm" class="view" hidden aria-labelledby="confirm-title">
+      <div class="container container--narrow">
+        <a class="backlink" href="#/home" id="confirm-back">← 返回号源</a>
+        <h1 id="confirm-title" class="h1" tabindex="-1">确认预约信息</h1>
+
+        <div id="confirm-form-card" class="confirm-grid">
+          <div class="card">
+            <h2 class="h2">预约明细</h2>
+            <dl id="confirm-summary" class="summary"></dl>
+          </div>
+          <div class="card confirm-form">
+            <label class="field" for="confirm-patient">就诊人
+              <select id="confirm-patient" name="patient"></select>
+            </label>
+            <p class="hint"><a href="#/patients">＋ 新增就诊人</a>（姓名、身份证号、手机号均需校验）</p>
+
+            <div id="confirm-limited" class="alert alert--warn" hidden>
+              <p id="confirm-limited-text"></p>
+              <label class="check" for="confirm-limited-check">
+                <input type="checkbox" id="confirm-limited-check">
+                <span>我已知悉限约规则，仍要预约</span>
+              </label>
+            </div>
+
+            <div class="notices">
+              <h2 class="h2">就诊须知</h2>
+              <ul id="confirm-notice-list"></ul>
+            </div>
+
+            <div id="confirm-error" class="alert alert--danger" role="alert" hidden></div>
+            <button id="confirm-submit" class="btn btn--primary btn--block" type="button">提交预约</button>
+          </div>
+        </div>
+
+        <div id="confirm-success" class="card success-panel" hidden>
+          <h2 class="h2">预约成功</h2>
+          <p id="success-no" class="success-no"></p>
+          <p id="success-detail" class="success-detail"></p>
+          <p id="success-promoted" class="alert alert--ok" hidden></p>
+          <div class="row">
+            <a class="btn btn--primary" href="#/appointments">查看我的预约</a>
+            <a class="btn" href="#/home" id="success-again">继续预约</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== 我的预约 ============================== -->
+    <section id="view-appointments" class="view" hidden aria-labelledby="appt-title">
+      <div class="container">
+        <h1 id="appt-title" class="h1" tabindex="-1">我的预约</h1>
+        <div id="appt-tabs" class="pill-tabs" role="tablist" aria-label="按状态筛选预约"></div>
+        <div id="appt-list" class="list"></div>
+        <p id="appt-empty" class="empty" hidden>暂无预约记录</p>
+      </div>
+    </section>
+
+    <!-- ============================== 候补队列 ============================== -->
+    <section id="view-waitlist" class="view" hidden aria-labelledby="waitlist-title">
+      <div class="container">
+        <h1 id="waitlist-title" class="h1" tabindex="-1">候补队列</h1>
+        <p class="lead">某医生某半天 8 个号源全部约满时可加入候补；有号源释放时按提交顺序自动补位；同一就诊人同一医生同时仅 1 条待候补。</p>
+        <div id="waitlist-list" class="list"></div>
+        <p id="waitlist-empty" class="empty" hidden>暂无候补记录</p>
+      </div>
+    </section>
+
+    <!-- ============================== 统计对账 ============================== -->
+    <section id="view-stats" class="view" hidden aria-labelledby="stats-title">
+      <div class="container">
+        <h1 id="stats-title" class="h1" tabindex="-1">统计对账</h1>
+        <div id="stats-cards" class="stat-cards"></div>
+        <p class="lead" id="stats-formula">口径：使用率 = 已约号数 ÷ 可放号数（分母 = 全部号源 − 停诊号源）；候补成功率 = 补位成功数 ÷ 候补总数。</p>
+
+        <div class="table-cards">
+          <div class="card">
+            <h2 class="h2">按大科</h2>
+            <div class="table-wrap"><table id="stats-major" class="data-table"></table></div>
+          </div>
+          <div class="card">
+            <h2 class="h2">按职称</h2>
+            <div class="table-wrap"><table id="stats-title-tbl" class="data-table"></table></div>
+          </div>
+          <div class="card">
+            <h2 class="h2">按半天</h2>
+            <div class="table-wrap"><table id="stats-half" class="data-table"></table></div>
+          </div>
+        </div>
+
+        <p id="stats-recon" class="recon" aria-live="polite"></p>
+        <div id="stats-appts" class="stat-cards stat-cards--small"></div>
+      </div>
+    </section>
+
+    <!-- ============================== 就诊人 ============================== -->
+    <section id="view-patients" class="view" hidden aria-labelledby="patients-title">
+      <div class="container">
+        <h1 id="patients-title" class="h1" tabindex="-1">就诊人</h1>
+        <div class="patients-layout">
+          <div class="card">
+            <h2 class="h2">已保存就诊人</h2>
+            <ul id="patient-list" class="patient-list"></ul>
+          </div>
+          <div class="card">
+            <h2 class="h2">新增就诊人</h2>
+            <form id="patient-form" novalidate>
+              <label class="field" for="pf-name">姓名
+                <input id="pf-name" name="name" type="text" autocomplete="off" placeholder="2–20 个字">
+              </label>
+              <label class="field" for="pf-id">身份证号
+                <input id="pf-id" name="id_card" type="text" inputmode="text" autocomplete="off" placeholder="18 位身份证号" maxlength="18">
+              </label>
+              <label class="field" for="pf-phone">手机号
+                <input id="pf-phone" name="phone" type="tel" inputmode="numeric" autocomplete="off" placeholder="11 位手机号" maxlength="11">
+              </label>
+              <div id="pf-errors" class="alert alert--danger" role="alert" hidden></div>
+              <button id="pf-submit" class="btn btn--primary btn--block" type="submit">保存就诊人</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>浔川大学附属医院 · 预约挂号模拟系统（教学演示）</p>
+      <p>全部医院、医生、就诊人与号源数据均为虚构 · 仅用于教学与评测 · 不产生真实挂号与费用</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <dialog id="modal" class="modal" aria-labelledby="modal-title">
+    <h2 id="modal-title" class="h2">确认操作</h2>
+    <p id="modal-body"></p>
+    <div class="row row--end">
+      <button id="modal-cancel" class="btn" type="button">取消</button>
+      <button id="modal-ok" class="btn btn--primary" type="button">确认</button>
+    </div>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "xunchuan-hospital-reference",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "浔川大学附属医院预约挂号模拟系统 · 参考成品（虚构数据，仅用于教学与评测）",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}
