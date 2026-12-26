@@ -1,0 +1,79 @@
+{
+  "version": "1.0",
+  "timezone": "Asia/Shanghai",
+  "release_window_days": 7,
+  "slot_step_minutes": 30,
+  "sessions": {
+    "am": {
+      "label": "上午",
+      "first": "08:00",
+      "last": "11:30"
+    },
+    "pm": {
+      "label": "下午",
+      "first": "14:00",
+      "last": "17:30"
+    }
+  },
+  "normal_per_halfday": 6,
+  "addon_per_halfday": 2,
+  "today_cutoff": "07:30",
+  "same_dept_daily_limit": 2,
+  "limited_window_days": 30,
+  "limited_cancel_threshold": 3,
+  "refund_cutoff_days_before": 1,
+  "refund_cutoff_time": "16:00",
+  "waitlist_estimate_rules": {
+    "within24h_max_position": 2,
+    "within3d_max_position": 5
+  },
+  "suspensions": [
+    {
+      "doctor_id": "D006",
+      "weekday": "tue",
+      "half": "pm",
+      "reason": "进修学习"
+    },
+    {
+      "doctor_id": "D017",
+      "weekday": "wed",
+      "half": "am",
+      "reason": "教学查房"
+    },
+    {
+      "doctor_id": "D033",
+      "weekday": "fri",
+      "half": "am",
+      "reason": "对口帮扶"
+    },
+    {
+      "doctor_id": "D042",
+      "weekday": "thu",
+      "half": "am",
+      "reason": "设备检修"
+    }
+  ],
+  "error_code_list": [
+    "INVALID_NAME",
+    "INVALID_IDCARD",
+    "INVALID_PHONE",
+    "PATIENT_NOT_FOUND",
+    "PATIENT_DUPLICATE",
+    "SLOT_NOT_FOUND",
+    "SLOT_SUSPENDED",
+    "SLOT_EXPIRED",
+    "SLOT_FULL",
+    "SAME_SLOT",
+    "DEPT_DAILY_LIMIT",
+    "LIMITED_CONFIRM_REQUIRED",
+    "APPT_NOT_FOUND",
+    "APPT_NOT_ACTIVE",
+    "REFUND_WINDOW_CLOSED",
+    "CHANGE_SAME_SLOT",
+    "WAITLIST_NOT_FULL",
+    "WAITLIST_DUPLICATE",
+    "WAITLIST_CONFLICT",
+    "WAITLIST_NOT_FOUND",
+    "WAITLIST_NOT_WAITING"
+  ]
+}

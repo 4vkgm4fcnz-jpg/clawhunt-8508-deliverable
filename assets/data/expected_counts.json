@@ -1,0 +1,29 @@
+{
+  "note": "期望值：48 位医生 × 每人每周 4 个半天 × 每半天 8 个号序",
+  "majors": 4,
+  "subs": 12,
+  "doctors": 48,
+  "doctors_per_sub": 4,
+  "titles": {
+    "主任医师": 12,
+    "副主任医师": 24,
+    "主治医师": 12
+  },
+  "fees_yuan": {
+    "主任医师": 50,
+    "副主任医师": 30,
+    "主治医师": 15
+  },
+  "halfdays_per_doctor_per_week": 4,
+  "slots_per_halfday": 8,
+  "normal_per_halfday": 6,
+  "addon_per_halfday": 2,
+  "slots_per_doctor_per_window": 32,
+  "slots_total_per_window": 1536,
+  "suspension_halfdays_per_window": 4,
+  "suspended_slots_per_window": 32,
+  "bookable_slots_per_window": 1504,
+  "patient_samples": 6,
+  "error_codes": 21,
+  "tokens": 36
+}

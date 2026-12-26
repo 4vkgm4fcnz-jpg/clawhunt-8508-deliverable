@@ -1,0 +1,1157 @@
+{
+  "note": "虚构数据 · 仅用于教学与评测；姓名、职称、排班均非真实医生信息",
+  "doctors": [
+    {
+      "id": "D001",
+      "name": "顾承岳",
+      "title": "主任医师",
+      "fee_yuan": 50,
+      "major_id": "M1",
+      "sub_id": "S101",
+      "schedule": {
+        "mon": [
+          "am",
+          "pm"
+        ],
+        "tue": [],
+        "wed": [
+          "am"
+        ],
+        "thu": [],
+        "fri": [
+          "am"
+        ],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D002",
+      "name": "沈亦棠",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M1",
+      "sub_id": "S101",
+      "schedule": {
+        "mon": [
+          "pm"
+        ],
+        "tue": [
+          "am",
+          "pm"
+        ],
+        "wed": [],
+        "thu": [
+          "am"
+        ],
+        "fri": [],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D003",
+      "name": "陆知衡",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M1",
+      "sub_id": "S101",
+      "schedule": {
+        "mon": [],
+        "tue": [
+          "am"
+        ],
+        "wed": [
+          "am",
+          "pm"
+        ],
+        "thu": [],
+        "fri": [],
+        "sat": [
+          "am"
+        ],
+        "sun": []
+      }
+    },
+    {
+      "id": "D004",
+      "name": "许砚青",
+      "title": "主治医师",
+      "fee_yuan": 15,
+      "major_id": "M1",
+      "sub_id": "S101",
+      "schedule": {
+        "mon": [],
+        "tue": [],
+        "wed": [],
+        "thu": [
+          "am",
+          "pm"
+        ],
+        "fri": [
+          "pm"
+        ],
+        "sat": [],
+        "sun": [
+          "am"
+        ]
+      }
+    },
+    {
+      "id": "D005",
+      "name": "梁书蘅",
+      "title": "主任医师",
+      "fee_yuan": 50,
+      "major_id": "M1",
+      "sub_id": "S102",
+      "schedule": {
+        "mon": [
+          "am",
+          "pm"
+        ],
+        "tue": [],
+        "wed": [
+          "am"
+        ],
+        "thu": [],
+        "fri": [
+          "am"
+        ],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D006",
+      "name": "宋清和",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M1",
+      "sub_id": "S102",
+      "schedule": {
+        "mon": [
+          "pm"
+        ],
+        "tue": [
+          "am",
+          "pm"
+        ],
+        "wed": [],
+        "thu": [
+          "am"
+        ],
+        "fri": [],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D007",
+      "name": "贺云岫",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M1",
+      "sub_id": "S102",
+      "schedule": {
+        "mon": [],
+        "tue": [
+          "am"
+        ],
+        "wed": [
+          "am",
+          "pm"
+        ],
+        "thu": [],
+        "fri": [],
+        "sat": [
+          "am"
+        ],
+        "sun": []
+      }
+    },
+    {
+      "id": "D008",
+      "name": "邵景行",
+      "title": "主治医师",
+      "fee_yuan": 15,
+      "major_id": "M1",
+      "sub_id": "S102",
+      "schedule": {
+        "mon": [],
+        "tue": [],
+        "wed": [],
+        "thu": [
+          "am",
+          "pm"
+        ],
+        "fri": [
+          "pm"
+        ],
+        "sat": [],
+        "sun": [
+          "am"
+        ]
+      }
+    },
+    {
+      "id": "D009",
+      "name": "裴知微",
+      "title": "主任医师",
+      "fee_yuan": 50,
+      "major_id": "M1",
+      "sub_id": "S103",
+      "schedule": {
+        "mon": [
+          "am",
+          "pm"
+        ],
+        "tue": [],
+        "wed": [
+          "am"
+        ],
+        "thu": [],
+        "fri": [
+          "am"
+        ],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D010",
+      "name": "温书白",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M1",
+      "sub_id": "S103",
+      "schedule": {
+        "mon": [
+          "pm"
+        ],
+        "tue": [
+          "am",
+          "pm"
+        ],
+        "wed": [],
+        "thu": [
+          "am"
+        ],
+        "fri": [],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D011",
+      "name": "阮清晏",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M1",
+      "sub_id": "S103",
+      "schedule": {
+        "mon": [],
+        "tue": [
+          "am"
+        ],
+        "wed": [
+          "am",
+          "pm"
+        ],
+        "thu": [],
+        "fri": [],
+        "sat": [
+          "am"
+        ],
+        "sun": []
+      }
+    },
+    {
+      "id": "D012",
+      "name": "岑亦舟",
+      "title": "主治医师",
+      "fee_yuan": 15,
+      "major_id": "M1",
+      "sub_id": "S103",
+      "schedule": {
+        "mon": [],
+        "tue": [],
+        "wed": [],
+        "thu": [
+          "am",
+          "pm"
+        ],
+        "fri": [
+          "pm"
+        ],
+        "sat": [],
+        "sun": [
+          "am"
+        ]
+      }
+    },
+    {
+      "id": "D013",
+      "name": "霍明远",
+      "title": "主任医师",
+      "fee_yuan": 50,
+      "major_id": "M2",
+      "sub_id": "S201",
+      "schedule": {
+        "mon": [
+          "am",
+          "pm"
+        ],
+        "tue": [],
+        "wed": [
+          "am"
+        ],
+        "thu": [],
+        "fri": [
+          "am"
+        ],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D014",
+      "name": "傅景深",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M2",
+      "sub_id": "S201",
+      "schedule": {
+        "mon": [
+          "pm"
+        ],
+        "tue": [
+          "am",
+          "pm"
+        ],
+        "wed": [],
+        "thu": [
+          "am"
+        ],
+        "fri": [],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D015",
+      "name": "邹叙白",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M2",
+      "sub_id": "S201",
+      "schedule": {
+        "mon": [],
+        "tue": [
+          "am"
+        ],
+        "wed": [
+          "am",
+          "pm"
+        ],
+        "thu": [],
+        "fri": [],
+        "sat": [
+          "am"
+        ],
+        "sun": []
+      }
+    },
+    {
+      "id": "D016",
+      "name": "闻予朗",
+      "title": "主治医师",
+      "fee_yuan": 15,
+      "major_id": "M2",
+      "sub_id": "S201",
+      "schedule": {
+        "mon": [],
+        "tue": [],
+        "wed": [],
+        "thu": [
+          "am",
+          "pm"
+        ],
+        "fri": [
+          "pm"
+        ],
+        "sat": [],
+        "sun": [
+          "am"
+        ]
+      }
+    },
+    {
+      "id": "D017",
+      "name": "秦越石",
+      "title": "主任医师",
+      "fee_yuan": 50,
+      "major_id": "M2",
+      "sub_id": "S202",
+      "schedule": {
+        "mon": [
+          "am",
+          "pm"
+        ],
+        "tue": [],
+        "wed": [
+          "am"
+        ],
+        "thu": [],
+        "fri": [
+          "am"
+        ],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D018",
+      "name": "钟叙衡",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M2",
+      "sub_id": "S202",
+      "schedule": {
+        "mon": [
+          "pm"
+        ],
+        "tue": [
+          "am",
+          "pm"
+        ],
+        "wed": [],
+        "thu": [
+          "am"
+        ],
+        "fri": [],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D019",
+      "name": "白砚洲",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M2",
+      "sub_id": "S202",
+      "schedule": {
+        "mon": [],
+        "tue": [
+          "am"
+        ],
+        "wed": [
+          "am",
+          "pm"
+        ],
+        "thu": [],
+        "fri": [],
+        "sat": [
+          "am"
+        ],
+        "sun": []
+      }
+    },
+    {
+      "id": "D020",
+      "name": "关予安",
+      "title": "主治医师",
+      "fee_yuan": 15,
+      "major_id": "M2",
+      "sub_id": "S202",
+      "schedule": {
+        "mon": [],
+        "tue": [],
+        "wed": [],
+        "thu": [
+          "am",
+          "pm"
+        ],
+        "fri": [
+          "pm"
+        ],
+        "sat": [],
+        "sun": [
+          "am"
+        ]
+      }
+    },
+    {
+      "id": "D021",
+      "name": "高见川",
+      "title": "主任医师",
+      "fee_yuan": 50,
+      "major_id": "M2",
+      "sub_id": "S203",
+      "schedule": {
+        "mon": [
+          "am",
+          "pm"
+        ],
+        "tue": [],
+        "wed": [
+          "am"
+        ],
+        "thu": [],
+        "fri": [
+          "am"
+        ],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D022",
+      "name": "蒋云起",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M2",
+      "sub_id": "S203",
+      "schedule": {
+        "mon": [
+          "pm"
+        ],
+        "tue": [
+          "am",
+          "pm"
+        ],
+        "wed": [],
+        "thu": [
+          "am"
+        ],
+        "fri": [],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D023",
+      "name": "卢望舒",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M2",
+      "sub_id": "S203",
+      "schedule": {
+        "mon": [],
+        "tue": [
+          "am"
+        ],
+        "wed": [
+          "am",
+          "pm"
+        ],
+        "thu": [],
+        "fri": [],
+        "sat": [
+          "am"
+        ],
+        "sun": []
+      }
+    },
+    {
+      "id": "D024",
+      "name": "莫怀瑾",
+      "title": "主治医师",
+      "fee_yuan": 15,
+      "major_id": "M2",
+      "sub_id": "S203",
+      "schedule": {
+        "mon": [],
+        "tue": [],
+        "wed": [],
+        "thu": [
+          "am",
+          "pm"
+        ],
+        "fri": [
+          "pm"
+        ],
+        "sat": [],
+        "sun": [
+          "am"
+        ]
+      }
+    },
+    {
+      "id": "D025",
+      "name": "苏晚晴",
+      "title": "主任医师",
+      "fee_yuan": 50,
+      "major_id": "M3",
+      "sub_id": "S301",
+      "schedule": {
+        "mon": [
+          "am",
+          "pm"
+        ],
+        "tue": [],
+        "wed": [
+          "am"
+        ],
+        "thu": [],
+        "fri": [
+          "am"
+        ],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D026",
+      "name": "林疏桐",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M3",
+      "sub_id": "S301",
+      "schedule": {
+        "mon": [
+          "pm"
+        ],
+        "tue": [
+          "am",
+          "pm"
+        ],
+        "wed": [],
+        "thu": [
+          "am"
+        ],
+        "fri": [],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D027",
+      "name": "乔静姝",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M3",
+      "sub_id": "S301",
+      "schedule": {
+        "mon": [],
+        "tue": [
+          "am"
+        ],
+        "wed": [
+          "am",
+          "pm"
+        ],
+        "thu": [],
+        "fri": [],
+        "sat": [
+          "am"
+        ],
+        "sun": []
+      }
+    },
+    {
+      "id": "D028",
+      "name": "祝清妍",
+      "title": "主治医师",
+      "fee_yuan": 15,
+      "major_id": "M3",
+      "sub_id": "S301",
+      "schedule": {
+        "mon": [],
+        "tue": [],
+        "wed": [],
+        "thu": [
+          "am",
+          "pm"
+        ],
+        "fri": [
+          "pm"
+        ],
+        "sat": [],
+        "sun": [
+          "am"
+        ]
+      }
+    },
+    {
+      "id": "D029",
+      "name": "叶知秋",
+      "title": "主任医师",
+      "fee_yuan": 50,
+      "major_id": "M3",
+      "sub_id": "S302",
+      "schedule": {
+        "mon": [
+          "am",
+          "pm"
+        ],
+        "tue": [],
+        "wed": [
+          "am"
+        ],
+        "thu": [],
+        "fri": [
+          "am"
+        ],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D030",
+      "name": "黎清欢",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M3",
+      "sub_id": "S302",
+      "schedule": {
+        "mon": [
+          "pm"
+        ],
+        "tue": [
+          "am",
+          "pm"
+        ],
+        "wed": [],
+        "thu": [
+          "am"
+        ],
+        "fri": [],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D031",
+      "name": "夏听澜",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M3",
+      "sub_id": "S302",
+      "schedule": {
+        "mon": [],
+        "tue": [
+          "am"
+        ],
+        "wed": [
+          "am",
+          "pm"
+        ],
+        "thu": [],
+        "fri": [],
+        "sat": [
+          "am"
+        ],
+        "sun": []
+      }
+    },
+    {
+      "id": "D032",
+      "name": "池念慈",
+      "title": "主治医师",
+      "fee_yuan": 15,
+      "major_id": "M3",
+      "sub_id": "S302",
+      "schedule": {
+        "mon": [],
+        "tue": [],
+        "wed": [],
+        "thu": [
+          "am",
+          "pm"
+        ],
+        "fri": [
+          "pm"
+        ],
+        "sat": [],
+        "sun": [
+          "am"
+        ]
+      }
+    },
+    {
+      "id": "D033",
+      "name": "唐菀青",
+      "title": "主任医师",
+      "fee_yuan": 50,
+      "major_id": "M3",
+      "sub_id": "S303",
+      "schedule": {
+        "mon": [
+          "am",
+          "pm"
+        ],
+        "tue": [],
+        "wed": [
+          "am"
+        ],
+        "thu": [],
+        "fri": [
+          "am"
+        ],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D034",
+      "name": "狄小满",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M3",
+      "sub_id": "S303",
+      "schedule": {
+        "mon": [
+          "pm"
+        ],
+        "tue": [
+          "am",
+          "pm"
+        ],
+        "wed": [],
+        "thu": [
+          "am"
+        ],
+        "fri": [],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D035",
+      "name": "阮星遥",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M3",
+      "sub_id": "S303",
+      "schedule": {
+        "mon": [],
+        "tue": [
+          "am"
+        ],
+        "wed": [
+          "am",
+          "pm"
+        ],
+        "thu": [],
+        "fri": [],
+        "sat": [
+          "am"
+        ],
+        "sun": []
+      }
+    },
+    {
+      "id": "D036",
+      "name": "祝安歌",
+      "title": "主治医师",
+      "fee_yuan": 15,
+      "major_id": "M3",
+      "sub_id": "S303",
+      "schedule": {
+        "mon": [],
+        "tue": [],
+        "wed": [],
+        "thu": [
+          "am",
+          "pm"
+        ],
+        "fri": [
+          "pm"
+        ],
+        "sat": [],
+        "sun": [
+          "am"
+        ]
+      }
+    },
+    {
+      "id": "D037",
+      "name": "应清嘉",
+      "title": "主任医师",
+      "fee_yuan": 50,
+      "major_id": "M4",
+      "sub_id": "S401",
+      "schedule": {
+        "mon": [
+          "am",
+          "pm"
+        ],
+        "tue": [],
+        "wed": [
+          "am"
+        ],
+        "thu": [],
+        "fri": [
+          "am"
+        ],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D038",
+      "name": "容知夏",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M4",
+      "sub_id": "S401",
+      "schedule": {
+        "mon": [
+          "pm"
+        ],
+        "tue": [
+          "am",
+          "pm"
+        ],
+        "wed": [],
+        "thu": [
+          "am"
+        ],
+        "fri": [],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D039",
+      "name": "柳听白",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M4",
+      "sub_id": "S401",
+      "schedule": {
+        "mon": [],
+        "tue": [
+          "am"
+        ],
+        "wed": [
+          "am",
+          "pm"
+        ],
+        "thu": [],
+        "fri": [],
+        "sat": [
+          "am"
+        ],
+        "sun": []
+      }
+    },
+    {
+      "id": "D040",
+      "name": "舒明澈",
+      "title": "主治医师",
+      "fee_yuan": 15,
+      "major_id": "M4",
+      "sub_id": "S401",
+      "schedule": {
+        "mon": [],
+        "tue": [],
+        "wed": [],
+        "thu": [
+          "am",
+          "pm"
+        ],
+        "fri": [
+          "pm"
+        ],
+        "sat": [],
+        "sun": [
+          "am"
+        ]
+      }
+    },
+    {
+      "id": "D041",
+      "name": "卓砚清",
+      "title": "主任医师",
+      "fee_yuan": 50,
+      "major_id": "M4",
+      "sub_id": "S402",
+      "schedule": {
+        "mon": [
+          "am",
+          "pm"
+        ],
+        "tue": [],
+        "wed": [
+          "am"
+        ],
+        "thu": [],
+        "fri": [
+          "am"
+        ],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D042",
+      "name": "辛望舒",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M4",
+      "sub_id": "S402",
+      "schedule": {
+        "mon": [
+          "pm"
+        ],
+        "tue": [
+          "am",
+          "pm"
+        ],
+        "wed": [],
+        "thu": [
+          "am"
+        ],
+        "fri": [],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D043",
+      "name": "易云舟",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M4",
+      "sub_id": "S402",
+      "schedule": {
+        "mon": [],
+        "tue": [
+          "am"
+        ],
+        "wed": [
+          "am",
+          "pm"
+        ],
+        "thu": [],
+        "fri": [],
+        "sat": [
+          "am"
+        ],
+        "sun": []
+      }
+    },
+    {
+      "id": "D044",
+      "name": "檀知远",
+      "title": "主治医师",
+      "fee_yuan": 15,
+      "major_id": "M4",
+      "sub_id": "S402",
+      "schedule": {
+        "mon": [],
+        "tue": [],
+        "wed": [],
+        "thu": [
+          "am",
+          "pm"
+        ],
+        "fri": [
+          "pm"
+        ],
+        "sat": [],
+        "sun": [
+          "am"
+        ]
+      }
+    },
+    {
+      "id": "D045",
+      "name": "席云舒",
+      "title": "主任医师",
+      "fee_yuan": 50,
+      "major_id": "M4",
+      "sub_id": "S403",
+      "schedule": {
+        "mon": [
+          "am",
+          "pm"
+        ],
+        "tue": [],
+        "wed": [
+          "am"
+        ],
+        "thu": [],
+        "fri": [
+          "am"
+        ],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D046",
+      "name": "荣景和",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M4",
+      "sub_id": "S403",
+      "schedule": {
+        "mon": [
+          "pm"
+        ],
+        "tue": [
+          "am",
+          "pm"
+        ],
+        "wed": [],
+        "thu": [
+          "am"
+        ],
+        "fri": [],
+        "sat": [],
+        "sun": []
+      }
+    },
+    {
+      "id": "D047",
+      "name": "储墨白",
+      "title": "副主任医师",
+      "fee_yuan": 30,
+      "major_id": "M4",
+      "sub_id": "S403",
+      "schedule": {
+        "mon": [],
+        "tue": [
+          "am"
+        ],
+        "wed": [
+          "am",
+          "pm"
+        ],
+        "thu": [],
+        "fri": [],
+        "sat": [
+          "am"
+        ],
+        "sun": []
+      }
+    },
+    {
+      "id": "D048",
+      "name": "聂清远",
+      "title": "主治医师",
+      "fee_yuan": 15,
+      "major_id": "M4",
+      "sub_id": "S403",
+      "schedule": {
+        "mon": [],
+        "tue": [],
+        "wed": [],
+        "thu": [
+          "am",
+          "pm"
+        ],
+        "fri": [
+          "pm"
+        ],
+        "sat": [],
+        "sun": [
+          "am"
+        ]
+      }
+    }
+  ]
+}
