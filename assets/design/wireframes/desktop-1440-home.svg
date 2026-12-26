@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1800" width="1440" height="1800" role="img" aria-label="浔川大学附属医院预约挂号模拟系统 · 首页线框图 1440×1800">
+<title>浔川大学附属医院预约挂号模拟系统 · 首页线框图 1440×1800</title>
+<rect x="0" y="0" width="1440" height="1800" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1440" height="37" rx="0" fill="#EEF2F6" stroke="#EEF2F6" stroke-width="0"/>
+<text x="120" y="24" font-size="13" font-weight="600" fill="#1D6FB8" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">虚构数据 · 仅用于教学与评测</text>
+<text x="1320" y="24" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="end" font-family="ui-monospace,Menlo,monospace">模拟时间：2026-12-26 21:30 周六</text>
+<rect x="0" y="37" width="1440" height="65" rx="0" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<rect x="120" y="55" width="32" height="32" rx="8" fill="#FFFFFF" stroke="#1D6FB8" stroke-width="1.5"/>
+<text x="162" y="70" font-size="19" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">浔川大学附属医院</text>
+<text x="162" y="88" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">预约挂号模拟系统</text>
+<rect x="1268" y="59" width="52" height="30" rx="15" fill="#F7F9FB" stroke="#F7F9FB" stroke-width="0"/>
+<text x="1294.0" y="79" font-size="14" font-weight="400" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">就诊人</text>
+<rect x="1200" y="59" width="60" height="30" rx="15" fill="#F7F9FB" stroke="#F7F9FB" stroke-width="0"/>
+<text x="1230.0" y="79" font-size="14" font-weight="400" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">统计对账</text>
+<rect x="1132" y="59" width="60" height="30" rx="15" fill="#F7F9FB" stroke="#F7F9FB" stroke-width="0"/>
+<text x="1162.0" y="79" font-size="14" font-weight="400" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">候补队列</text>
+<rect x="1064" y="59" width="60" height="30" rx="15" fill="#F7F9FB" stroke="#F7F9FB" stroke-width="0"/>
+<text x="1094.0" y="79" font-size="14" font-weight="400" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">我的预约</text>
+<rect x="996" y="59" width="60" height="30" rx="15" fill="#1D6FB8" stroke="#1D6FB8" stroke-width="0"/>
+<text x="1026.0" y="79" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">预约挂号</text>
+<text x="120" y="120" font-size="16" font-weight="700" fill="#22313F" text-anchor="start" font-family="ui-monospace,Menlo,monospace">线框图 · desktop-1440-home</text>
+<text x="120" y="140" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">画布 1440×1800 · 内容容器 1200（x=120..1320）· 医生卡 3 列 304×220 gap 24</text>
+<rect x="120" y="164" width="200" height="18" rx="9" fill="#EEF2F6" stroke="#EEF2F6" stroke-width="0"/>
+<text x="130" y="178" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">放号窗口 12-26 至 01-01</text>
+<text x="120" y="232" font-size="30" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">按科室与出诊日，选一位医生看号</text>
+<rect x="120" y="254" width="640" height="6" rx="3.0" fill="#6B7C8F" opacity="0.55"/>
+<rect x="120" y="270" width="550" height="6" rx="3.0" fill="#6B7C8F" opacity="0.55"/>
+<line x1="120" y1="296" x2="720" y2="296" stroke="#1D6FB8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="420.0" y="291" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">hero 标题 30px / 副文 15px</text>
+<rect x="1104" y="158" width="216" height="84" rx="10" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="1120" y="194" font-size="22" font-weight="700" fill="#1D6FB8" text-anchor="start" font-family="ui-monospace,Menlo,monospace">8</text>
+<text x="1120" y="220" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">每个出诊半天号序（6 普通 + 2 加号）</text>
+<rect x="1104" y="248" width="216" height="70" rx="10" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="1120" y="278" font-size="22" font-weight="700" fill="#1D6FB8" text-anchor="start" font-family="ui-monospace,Menlo,monospace">07:30</text>
+<text x="1120" y="300" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">当日号停约时刻</text>
+<rect x="1104" y="326" width="216" height="70" rx="10" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="1120" y="356" font-size="22" font-weight="700" fill="#1D6FB8" text-anchor="start" font-family="ui-monospace,Menlo,monospace">16:00</text>
+<text x="1120" y="378" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">就诊日前 1 天退号截止</text>
+<rect x="120" y="440" width="1200" height="202" rx="16" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="140" y="472" font-size="13" font-weight="600" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">大科</text>
+<rect x="200" y="452" width="64" height="28" rx="14" fill="#1D6FB8" stroke="#1D6FB8" stroke-width="0"/>
+<text x="232" y="471" font-size="13" font-weight="500" fill="#FFFFFF" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">全部</text>
+<rect x="274" y="452" width="64" height="28" rx="14" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1"/>
+<text x="306" y="471" font-size="13" font-weight="500" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">内科</text>
+<rect x="348" y="452" width="64" height="28" rx="14" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1"/>
+<text x="380" y="471" font-size="13" font-weight="500" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">外科</text>
+<rect x="422" y="452" width="64" height="28" rx="14" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1"/>
+<text x="454" y="471" font-size="13" font-weight="500" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">妇儿</text>
+<rect x="496" y="452" width="64" height="28" rx="14" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1"/>
+<text x="528" y="471" font-size="13" font-weight="500" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">医技</text>
+<text x="140" y="512" font-size="13" font-weight="600" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">亚科</text>
+<rect x="200" y="492" width="54" height="28" rx="14" fill="#1D6FB8" stroke="#1D6FB8" stroke-width="0"/>
+<text x="227.0" y="511" font-size="13" font-weight="500" fill="#FFFFFF" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">全部</text>
+<rect x="262" y="492" width="96" height="28" rx="14" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1"/>
+<text x="310.0" y="511" font-size="13" font-weight="500" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">心血管内科</text>
+<rect x="366" y="492" width="82" height="28" rx="14" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1"/>
+<text x="407.0" y="511" font-size="13" font-weight="500" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">呼吸内科</text>
+<rect x="456" y="492" width="82" height="28" rx="14" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1"/>
+<text x="497.0" y="511" font-size="13" font-weight="500" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">消化内科</text>
+<rect x="546" y="492" width="82" height="28" rx="14" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1"/>
+<text x="587.0" y="511" font-size="13" font-weight="500" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">普通外科</text>
+<rect x="636" y="492" width="54" height="28" rx="14" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1"/>
+<text x="663.0" y="511" font-size="13" font-weight="500" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">骨科</text>
+<rect x="698" y="492" width="82" height="28" rx="14" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1"/>
+<text x="739.0" y="511" font-size="13" font-weight="500" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">神经外科</text>
+<rect x="788" y="492" width="54" height="28" rx="14" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1"/>
+<text x="815.0" y="511" font-size="13" font-weight="500" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">妇科</text>
+<rect x="850" y="492" width="54" height="28" rx="14" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1"/>
+<text x="877.0" y="511" font-size="13" font-weight="500" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">产科</text>
+<rect x="912" y="492" width="54" height="28" rx="14" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1"/>
+<text x="939.0" y="511" font-size="13" font-weight="500" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">儿科</text>
+<rect x="974" y="492" width="96" height="28" rx="14" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1"/>
+<text x="1022.0" y="511" font-size="13" font-weight="500" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">超声医学科</text>
+<rect x="1078" y="492" width="96" height="28" rx="14" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1"/>
+<text x="1126.0" y="511" font-size="13" font-weight="500" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">放射诊断科</text>
+<rect x="1182" y="492" width="96" height="28" rx="14" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1"/>
+<text x="1230.0" y="511" font-size="13" font-weight="500" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">功能检查科</text>
+<text x="140" y="556" font-size="13" font-weight="600" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">职称</text>
+<rect x="200" y="536" width="120" height="36" rx="6" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="214" y="559" font-size="13" font-weight="400" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">全部  ▾</text>
+<text x="350" y="556" font-size="13" font-weight="600" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">出诊日</text>
+<rect x="404" y="536" width="150" height="36" rx="6" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="418" y="559" font-size="13" font-weight="400" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">全部  ▾</text>
+<rect x="580" y="548" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="604" y="561" font-size="13" font-weight="400" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">只看有号</text>
+<text x="120" y="678" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">当前显示 48 位医生（全部 48 位；筛选：全部大科）</text>
+<line x1="120" y1="432" x2="1320" y2="432" stroke="#1D6FB8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="720.0" y="427" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">filters 1200×202（y=440）</text>
+<rect x="120" y="691" width="304" height="220" rx="10" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="140" y="727" font-size="19" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">顾承岳</text>
+<rect x="334" y="709" width="72" height="24" rx="12" fill="#EEF2F6" stroke="#EEF2F6" stroke-width="0"/>
+<text x="370" y="726" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">主任医师</text>
+<text x="140" y="755" font-size="14" font-weight="600" fill="#1D6FB8" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">心血管内科 · 内科</text>
+<rect x="140" y="769" width="260" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<rect x="140" y="782" width="224" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<text x="140" y="819" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">出诊：周一上午/下午 · 周三上午 · 周五上午</text>
+<text x="140" y="843" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">医事服务费 ¥50</text>
+<text x="140" y="881" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">近 7 天余号 32</text>
+<rect x="320" y="859" width="86" height="34" rx="6" fill="#1D6FB8" stroke="#1D6FB8" stroke-width="0"/>
+<text x="363" y="881" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">查看号源</text>
+<line x1="120" y1="683" x2="424" y2="683" stroke="#1D6FB8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="272.0" y="678" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">304</text>
+<line x1="424" y1="801" x2="448" y2="801" stroke="#1D6FB8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="426" y="805.0" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="start" font-family="ui-monospace,Menlo,monospace">24</text>
+<line x1="108" y1="691" x2="108" y2="911" stroke="#1D6FB8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="80" y="805.0" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="start" font-family="ui-monospace,Menlo,monospace">220</text>
+<rect x="448" y="691" width="304" height="220" rx="10" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="468" y="727" font-size="19" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">沈亦棠</text>
+<rect x="662" y="709" width="72" height="24" rx="12" fill="#EEF2F6" stroke="#EEF2F6" stroke-width="0"/>
+<text x="698" y="726" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">副主任医师</text>
+<text x="468" y="755" font-size="14" font-weight="600" fill="#1D6FB8" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">呼吸内科 · 内科</text>
+<rect x="468" y="769" width="260" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<rect x="468" y="782" width="224" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<text x="468" y="819" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">出诊：周一上午/下午 · 周三上午 · 周五上午</text>
+<text x="468" y="843" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">医事服务费 ¥50</text>
+<text x="468" y="881" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">近 7 天余号 32</text>
+<rect x="648" y="859" width="86" height="34" rx="6" fill="#1D6FB8" stroke="#1D6FB8" stroke-width="0"/>
+<text x="691" y="881" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">查看号源</text>
+<rect x="776" y="691" width="304" height="220" rx="10" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="796" y="727" font-size="19" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">陆知衡</text>
+<rect x="990" y="709" width="72" height="24" rx="12" fill="#EEF2F6" stroke="#EEF2F6" stroke-width="0"/>
+<text x="1026" y="726" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">副主任医师</text>
+<text x="796" y="755" font-size="14" font-weight="600" fill="#1D6FB8" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">消化内科 · 内科</text>
+<rect x="796" y="769" width="260" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<rect x="796" y="782" width="224" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<text x="796" y="819" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">出诊：周一上午/下午 · 周三上午 · 周五上午</text>
+<text x="796" y="843" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">医事服务费 ¥50</text>
+<text x="796" y="881" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">近 7 天余号 32</text>
+<rect x="976" y="859" width="86" height="34" rx="6" fill="#1D6FB8" stroke="#1D6FB8" stroke-width="0"/>
+<text x="1019" y="881" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">查看号源</text>
+<rect x="120" y="935" width="304" height="220" rx="10" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="140" y="971" font-size="19" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">许砚青</text>
+<rect x="334" y="953" width="72" height="24" rx="12" fill="#EEF2F6" stroke="#EEF2F6" stroke-width="0"/>
+<text x="370" y="970" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">主治医师</text>
+<text x="140" y="999" font-size="14" font-weight="600" fill="#1D6FB8" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">心血管内科 · 内科</text>
+<rect x="140" y="1013" width="260" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<rect x="140" y="1026" width="224" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<text x="140" y="1063" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">出诊：周一上午/下午 · 周三上午 · 周五上午</text>
+<text x="140" y="1087" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">医事服务费 ¥50</text>
+<text x="140" y="1125" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">近 7 天余号 32</text>
+<rect x="320" y="1103" width="86" height="34" rx="6" fill="#1D6FB8" stroke="#1D6FB8" stroke-width="0"/>
+<text x="363" y="1125" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">查看号源</text>
+<rect x="448" y="935" width="304" height="220" rx="10" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="468" y="971" font-size="19" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">梁书蘅</text>
+<rect x="662" y="953" width="72" height="24" rx="12" fill="#EEF2F6" stroke="#EEF2F6" stroke-width="0"/>
+<text x="698" y="970" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">主任医师</text>
+<text x="468" y="999" font-size="14" font-weight="600" fill="#1D6FB8" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">呼吸内科 · 内科</text>
+<rect x="468" y="1013" width="260" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<rect x="468" y="1026" width="224" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<text x="468" y="1063" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">出诊：周一上午/下午 · 周三上午 · 周五上午</text>
+<text x="468" y="1087" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">医事服务费 ¥50</text>
+<text x="468" y="1125" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">近 7 天余号 32</text>
+<rect x="648" y="1103" width="86" height="34" rx="6" fill="#1D6FB8" stroke="#1D6FB8" stroke-width="0"/>
+<text x="691" y="1125" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">查看号源</text>
+<rect x="776" y="935" width="304" height="220" rx="10" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="796" y="971" font-size="19" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">宋清和</text>
+<rect x="990" y="953" width="72" height="24" rx="12" fill="#EEF2F6" stroke="#EEF2F6" stroke-width="0"/>
+<text x="1026" y="970" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">副主任医师</text>
+<text x="796" y="999" font-size="14" font-weight="600" fill="#1D6FB8" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">消化内科 · 内科</text>
+<rect x="796" y="1013" width="260" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<rect x="796" y="1026" width="224" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<text x="796" y="1063" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">出诊：周一上午/下午 · 周三上午 · 周五上午</text>
+<text x="796" y="1087" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">医事服务费 ¥50</text>
+<text x="796" y="1125" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">近 7 天余号 32</text>
+<rect x="976" y="1103" width="86" height="34" rx="6" fill="#1D6FB8" stroke="#1D6FB8" stroke-width="0"/>
+<text x="1019" y="1125" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">查看号源</text>
+<rect x="120" y="1179" width="304" height="220" rx="10" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="140" y="1215" font-size="19" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">贺云岫</text>
+<rect x="334" y="1197" width="72" height="24" rx="12" fill="#EEF2F6" stroke="#EEF2F6" stroke-width="0"/>
+<text x="370" y="1214" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">副主任医师</text>
+<text x="140" y="1243" font-size="14" font-weight="600" fill="#1D6FB8" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">心血管内科 · 内科</text>
+<rect x="140" y="1257" width="260" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<rect x="140" y="1270" width="224" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<text x="140" y="1307" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">出诊：周一上午/下午 · 周三上午 · 周五上午</text>
+<text x="140" y="1331" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">医事服务费 ¥50</text>
+<text x="140" y="1369" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">近 7 天余号 32</text>
+<rect x="320" y="1347" width="86" height="34" rx="6" fill="#1D6FB8" stroke="#1D6FB8" stroke-width="0"/>
+<text x="363" y="1369" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">查看号源</text>
+<rect x="448" y="1179" width="304" height="220" rx="10" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="468" y="1215" font-size="19" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">邵景行</text>
+<rect x="662" y="1197" width="72" height="24" rx="12" fill="#EEF2F6" stroke="#EEF2F6" stroke-width="0"/>
+<text x="698" y="1214" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">主治医师</text>
+<text x="468" y="1243" font-size="14" font-weight="600" fill="#1D6FB8" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">呼吸内科 · 内科</text>
+<rect x="468" y="1257" width="260" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<rect x="468" y="1270" width="224" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<text x="468" y="1307" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">出诊：周一上午/下午 · 周三上午 · 周五上午</text>
+<text x="468" y="1331" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">医事服务费 ¥50</text>
+<text x="468" y="1369" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">近 7 天余号 32</text>
+<rect x="648" y="1347" width="86" height="34" rx="6" fill="#1D6FB8" stroke="#1D6FB8" stroke-width="0"/>
+<text x="691" y="1369" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">查看号源</text>
+<rect x="776" y="1179" width="304" height="220" rx="10" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="796" y="1215" font-size="19" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">裴知微</text>
+<rect x="990" y="1197" width="72" height="24" rx="12" fill="#EEF2F6" stroke="#EEF2F6" stroke-width="0"/>
+<text x="1026" y="1214" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">主任医师</text>
+<text x="796" y="1243" font-size="14" font-weight="600" fill="#1D6FB8" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">消化内科 · 内科</text>
+<rect x="796" y="1257" width="260" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<rect x="796" y="1270" width="224" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<text x="796" y="1307" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">出诊：周一上午/下午 · 周三上午 · 周五上午</text>
+<text x="796" y="1331" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">医事服务费 ¥50</text>
+<text x="796" y="1369" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">近 7 天余号 32</text>
+<rect x="976" y="1347" width="86" height="34" rx="6" fill="#1D6FB8" stroke="#1D6FB8" stroke-width="0"/>
+<text x="1019" y="1369" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">查看号源</text>
+<rect x="120" y="1423" width="304" height="220" rx="10" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="140" y="1459" font-size="19" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">温书白</text>
+<rect x="334" y="1441" width="72" height="24" rx="12" fill="#EEF2F6" stroke="#EEF2F6" stroke-width="0"/>
+<text x="370" y="1458" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">副主任医师</text>
+<text x="140" y="1487" font-size="14" font-weight="600" fill="#1D6FB8" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">心血管内科 · 内科</text>
+<rect x="140" y="1501" width="260" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<rect x="140" y="1514" width="224" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<text x="140" y="1551" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">出诊：周一上午/下午 · 周三上午 · 周五上午</text>
+<text x="140" y="1575" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">医事服务费 ¥50</text>
+<text x="140" y="1613" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">近 7 天余号 32</text>
+<rect x="320" y="1591" width="86" height="34" rx="6" fill="#1D6FB8" stroke="#1D6FB8" stroke-width="0"/>
+<text x="363" y="1613" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">查看号源</text>
+<rect x="448" y="1423" width="304" height="220" rx="10" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="468" y="1459" font-size="19" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">阮清晏</text>
+<rect x="662" y="1441" width="72" height="24" rx="12" fill="#EEF2F6" stroke="#EEF2F6" stroke-width="0"/>
+<text x="698" y="1458" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">副主任医师</text>
+<text x="468" y="1487" font-size="14" font-weight="600" fill="#1D6FB8" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">呼吸内科 · 内科</text>
+<rect x="468" y="1501" width="260" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<rect x="468" y="1514" width="224" height="5" rx="2.5" fill="#6B7C8F" opacity="0.55"/>
+<text x="468" y="1551" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">出诊：周一上午/下午 · 周三上午 · 周五上午</text>
+<text x="468" y="1575" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">医事服务费 ¥50</text>
+<text x="468" y="1613" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">近 7 天余号 32</text>
+<rect x="648" y="1591" width="86" height="34" rx="6" fill="#1D6FB8" stroke="#1D6FB8" stroke-width="0"/>
+<text x="691" y="1613" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">查看号源</text>
+<text x="120" y="1776" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">注：第三行起继续 3 列排布至 48 位医生（整页实测高度 4673px，见 measurements.json 与 screens/desktop-1440-home.png）</text>
+</svg>

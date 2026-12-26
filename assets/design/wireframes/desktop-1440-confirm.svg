@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1600" width="1440" height="1600" role="img" aria-label="浔川大学附属医院预约挂号模拟系统 · 确认页线框图 1440×1600">
+<title>浔川大学附属医院预约挂号模拟系统 · 确认页线框图 1440×1600</title>
+<rect x="0" y="0" width="1440" height="1600" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1440" height="37" rx="0" fill="#EEF2F6" stroke="#EEF2F6" stroke-width="0"/>
+<text x="120" y="24" font-size="13" font-weight="600" fill="#1D6FB8" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">虚构数据 · 仅用于教学与评测</text>
+<text x="1320" y="24" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="end" font-family="ui-monospace,Menlo,monospace">模拟时间：2026-12-26 21:30 周六</text>
+<rect x="0" y="37" width="1440" height="65" rx="0" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<rect x="120" y="55" width="32" height="32" rx="8" fill="#FFFFFF" stroke="#1D6FB8" stroke-width="1.5"/>
+<text x="162" y="70" font-size="19" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">浔川大学附属医院</text>
+<text x="162" y="88" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">预约挂号模拟系统</text>
+<rect x="1268" y="59" width="52" height="30" rx="15" fill="#F7F9FB" stroke="#F7F9FB" stroke-width="0"/>
+<text x="1294.0" y="79" font-size="14" font-weight="400" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">就诊人</text>
+<rect x="1200" y="59" width="60" height="30" rx="15" fill="#F7F9FB" stroke="#F7F9FB" stroke-width="0"/>
+<text x="1230.0" y="79" font-size="14" font-weight="400" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">统计对账</text>
+<rect x="1132" y="59" width="60" height="30" rx="15" fill="#F7F9FB" stroke="#F7F9FB" stroke-width="0"/>
+<text x="1162.0" y="79" font-size="14" font-weight="400" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">候补队列</text>
+<rect x="1064" y="59" width="60" height="30" rx="15" fill="#F7F9FB" stroke="#F7F9FB" stroke-width="0"/>
+<text x="1094.0" y="79" font-size="14" font-weight="400" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">我的预约</text>
+<rect x="996" y="59" width="60" height="30" rx="15" fill="#1D6FB8" stroke="#1D6FB8" stroke-width="0"/>
+<text x="1026.0" y="79" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">预约挂号</text>
+<text x="120" y="120" font-size="16" font-weight="700" fill="#22313F" text-anchor="start" font-family="ui-monospace,Menlo,monospace">线框图 · desktop-1440-confirm</text>
+<text x="120" y="140" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">画布 1440×1600 · 窄容器 960（x=240..1200）· 双卡各 470 gap 20</text>
+<text x="240" y="152" font-size="13" font-weight="400" fill="#1D6FB8" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">← 返回号源</text>
+<text x="240" y="194" font-size="24" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">确认预约信息</text>
+<rect x="240" y="209" width="470" height="251" rx="16" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="260" y="241" font-size="19" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">预约明细</text>
+<text x="260" y="284" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">医生</text>
+<text x="356" y="284" font-size="14" font-weight="600" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">顾承岳 · 主任医师</text>
+<text x="260" y="316" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">科室</text>
+<text x="356" y="316" font-size="14" font-weight="600" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">心血管内科 · 内科</text>
+<text x="260" y="348" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">就诊时间</text>
+<text x="356" y="348" font-size="14" font-weight="600" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">2026-12-28 周一 · 上午 08:00</text>
+<text x="260" y="380" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">号序</text>
+<text x="356" y="380" font-size="14" font-weight="600" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">第 01 号（普通号）</text>
+<text x="260" y="412" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">医事服务费</text>
+<text x="356" y="412" font-size="14" font-weight="600" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">¥50</text>
+<line x1="240" y1="201" x2="710" y2="201" stroke="#1D6FB8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="475.0" y="196" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">470</text>
+<line x1="710" y1="340" x2="730" y2="340" stroke="#1D6FB8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="712" y="344.0" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="start" font-family="ui-monospace,Menlo,monospace">20</text>
+<rect x="730" y="209" width="470" height="357" rx="16" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="751" y="240" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">就诊人</text>
+<rect x="751" y="252" width="428" height="41" rx="6" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="765" y="278" font-size="14" font-weight="400" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">陈砚舟 · 139****0001 · 6101**********0018  ▾</text>
+<text x="751" y="316" font-size="13" font-weight="400" fill="#1D6FB8" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">＋ 新增就诊人（姓名、身份证号、手机号均需校验）</text>
+<text x="751" y="354" font-size="19" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">就诊须知</text>
+<circle cx="757" cy="378" r="2.5" fill="#6B7C8F"/>
+<rect x="768" y="372" width="380" height="6" rx="3.0" fill="#6B7C8F" opacity="0.55"/>
+<circle cx="757" cy="400" r="2.5" fill="#6B7C8F"/>
+<rect x="768" y="394" width="350" height="6" rx="3.0" fill="#6B7C8F" opacity="0.55"/>
+<circle cx="757" cy="422" r="2.5" fill="#6B7C8F"/>
+<rect x="768" y="416" width="320" height="6" rx="3.0" fill="#6B7C8F" opacity="0.55"/>
+<circle cx="757" cy="444" r="2.5" fill="#6B7C8F"/>
+<rect x="768" y="438" width="290" height="6" rx="3.0" fill="#6B7C8F" opacity="0.55"/>
+<rect x="751" y="466" width="428" height="46" rx="8" fill="#EEF2F6" stroke="#9FB0C2" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="755" y="522" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">限约提示（仅限约名单出现）：warning 提示 + 勾选框「我已知悉限约规则，仍要预约」</text>
+<rect x="751" y="500" width="428" height="40" rx="6" fill="#1D6FB8"/>
+<text x="965" y="526" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">提交预约</text>
+<line x1="730" y1="470" x2="1200" y2="470" stroke="#1D6FB8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="965.0" y="465" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">提交按钮 428×40</text>
+<line x1="240" y1="620" x2="1200" y2="620" stroke="#9FB0C2" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="240" y="664" font-size="18" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">提交成功态（同视图切换，非新页面）</text>
+<rect x="240" y="690" width="960" height="240" rx="16" fill="#FFFFFF" stroke="#0C7A6B" stroke-width="1.5"/>
+<text x="264" y="728" font-size="19" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">预约成功</text>
+<text x="264" y="792" font-size="30" font-weight="700" fill="#0C7A6B" text-anchor="start" font-family="ui-monospace,Menlo,monospace">YY202612260001</text>
+<rect x="264" y="814" width="720" height="6" rx="3.0" fill="#6B7C8F" opacity="0.55"/>
+<rect x="264" y="830" width="619" height="6" rx="3.0" fill="#6B7C8F" opacity="0.55"/>
+<rect x="264" y="866" width="130" height="40" rx="6" fill="#1D6FB8" stroke="#1D6FB8" stroke-width="0"/>
+<text x="329" y="892" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">查看我的预约</text>
+<rect x="408" y="866" width="110" height="40" rx="6" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="463" y="892" font-size="13" font-weight="600" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">继续预约</text>
+<line x1="240" y1="960" x2="1200" y2="960" stroke="#9FB0C2" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="240" y="1004" font-size="18" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">错误提示态（alert--danger，带 data-code 与冲突单号）</text>
+<rect x="240" y="1026" width="960" height="96" rx="10" fill="#FFFFFF" stroke="#C0392B" stroke-width="1.5"/>
+<text x="262" y="1058" font-size="14" font-weight="600" fill="#C0392B" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">[SAME_SLOT] 该就诊人当日该时段已有有效预约，请勿重复预约</text>
+<circle cx="268" cy="1084" r="2.5" fill="#C0392B"/>
+<text x="278" y="1089" font-size="13" font-weight="400" fill="#C0392B" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">预约单 YY202612260001（2026-12-28 上午 08:00）</text>
+<text x="240" y="1170" font-size="18" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">确认页交互契约</text>
+<text x="240" y="1206" font-size="14" font-weight="400" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">① 明细只读，来自号源键 S-&lt;医生&gt;-&lt;YYYYMMDD&gt;-&lt;am|pm&gt;-&lt;01..08&gt; 的纯函数解析结果；</text>
+<text x="240" y="1236" font-size="14" font-weight="400" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">② 就诊人下拉默认选中第 1 位；切换就诊人实时刷新限约提示（近 30 天退号 ≥3 次）；</text>
+<text x="240" y="1266" font-size="14" font-weight="400" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">③ 「提交预约」调用 bookAppointment：成功 → 同视图切换成功面板并展示预约单号；失败 → 展示 [code] 与 conflicts；</text>
+<text x="240" y="1296" font-size="14" font-weight="400" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">④ 改约模式（带 reschedule 参数）复用本页：标题变「确认改约信息」，就诊人锁定原单，按钮变「提交改约」；</text>
+<text x="240" y="1326" font-size="14" font-weight="400" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">⑤ 键盘可达、aria-live 播报、错误框 role=alert；零外部请求。</text>
+<line x1="0" y1="1440" x2="1440" y2="1440" stroke="#9FB0C2" stroke-width="1"/>
+<text x="120" y="1468" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">浔川大学附属医院 · 预约挂号模拟系统（教学演示）</text>
+<text x="1320" y="1468" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="end" font-family="PingFang SC,Microsoft YaHei,sans-serif">全部医院、医生、就诊人与号源数据均为虚构 · 仅用于教学与评测</text>
+</svg>

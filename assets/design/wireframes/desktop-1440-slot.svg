@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1960" width="1440" height="1960" role="img" aria-label="浔川大学附属医院预约挂号模拟系统 · 号源页线框图 1440×1960">
+<title>浔川大学附属医院预约挂号模拟系统 · 号源页线框图 1440×1960</title>
+<rect x="0" y="0" width="1440" height="1960" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1440" height="37" rx="0" fill="#EEF2F6" stroke="#EEF2F6" stroke-width="0"/>
+<text x="120" y="24" font-size="13" font-weight="600" fill="#1D6FB8" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">虚构数据 · 仅用于教学与评测</text>
+<text x="1320" y="24" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="end" font-family="ui-monospace,Menlo,monospace">模拟时间：2026-12-26 21:30 周六</text>
+<rect x="0" y="37" width="1440" height="65" rx="0" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<rect x="120" y="55" width="32" height="32" rx="8" fill="#FFFFFF" stroke="#1D6FB8" stroke-width="1.5"/>
+<text x="162" y="70" font-size="19" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">浔川大学附属医院</text>
+<text x="162" y="88" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">预约挂号模拟系统</text>
+<rect x="1268" y="59" width="52" height="30" rx="15" fill="#F7F9FB" stroke="#F7F9FB" stroke-width="0"/>
+<text x="1294.0" y="79" font-size="14" font-weight="400" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">就诊人</text>
+<rect x="1200" y="59" width="60" height="30" rx="15" fill="#F7F9FB" stroke="#F7F9FB" stroke-width="0"/>
+<text x="1230.0" y="79" font-size="14" font-weight="400" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">统计对账</text>
+<rect x="1132" y="59" width="60" height="30" rx="15" fill="#F7F9FB" stroke="#F7F9FB" stroke-width="0"/>
+<text x="1162.0" y="79" font-size="14" font-weight="400" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">候补队列</text>
+<rect x="1064" y="59" width="60" height="30" rx="15" fill="#F7F9FB" stroke="#F7F9FB" stroke-width="0"/>
+<text x="1094.0" y="79" font-size="14" font-weight="400" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">我的预约</text>
+<rect x="996" y="59" width="60" height="30" rx="15" fill="#1D6FB8" stroke="#1D6FB8" stroke-width="0"/>
+<text x="1026.0" y="79" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">预约挂号</text>
+<text x="120" y="120" font-size="16" font-weight="700" fill="#22313F" text-anchor="start" font-family="ui-monospace,Menlo,monospace">线框图 · desktop-1440-slot</text>
+<text x="120" y="140" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">画布 1440×1960 · 主体 936 + 24 + 侧栏 240（图例）· 号序按钮 4 列 225×84 gap 12</text>
+<text x="120" y="152" font-size="13" font-weight="400" fill="#1D6FB8" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">← 返回医生列表</text>
+<text x="120" y="194" font-size="24" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">选择日期、半天与号序</text>
+<rect x="120" y="209" width="936" height="65" rx="12" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="140" y="248" font-size="19" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">顾承岳</text>
+<rect x="216" y="230" width="76" height="24" rx="12" fill="#EEF2F6" stroke="#EEF2F6" stroke-width="0"/>
+<text x="254" y="247" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">主任医师</text>
+<text x="310" y="248" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">科室 心血管内科 · 内科</text>
+<text x="510" y="248" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">医事服务费 ¥50</text>
+<text x="640" y="248" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">出诊 周一上午/下午 · 周三上午 · 周五上午</text>
+<rect x="120" y="290" width="127" height="71" rx="10" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="183" y="314" font-size="13" font-weight="700" fill="#6B7C8F" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">12-26</text>
+<text x="183" y="332" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">周六</text>
+<text x="183" y="350" font-size="12" font-weight="500" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">休</text>
+<line x1="120" y1="282" x2="247" y2="282" stroke="#1D6FB8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="183.5" y="277" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">127</text>
+<rect x="255" y="290" width="127" height="71" rx="10" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="318" y="314" font-size="13" font-weight="700" fill="#6B7C8F" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">12-27</text>
+<text x="318" y="332" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">周日</text>
+<text x="318" y="350" font-size="12" font-weight="500" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">休</text>
+<rect x="390" y="290" width="127" height="71" rx="10" fill="#EAF1F8" stroke="#1D6FB8" stroke-width="1.5"/>
+<text x="453" y="314" font-size="13" font-weight="700" fill="#1D6FB8" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">12-28</text>
+<text x="453" y="332" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">周一</text>
+<text x="453" y="350" font-size="12" font-weight="500" fill="#1D6FB8" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">余 16</text>
+<rect x="525" y="290" width="127" height="71" rx="10" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="588" y="314" font-size="13" font-weight="700" fill="#6B7C8F" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">12-29</text>
+<text x="588" y="332" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">周二</text>
+<text x="588" y="350" font-size="12" font-weight="500" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">休</text>
+<rect x="660" y="290" width="127" height="71" rx="10" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="723" y="314" font-size="13" font-weight="700" fill="#22313F" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">12-30</text>
+<text x="723" y="332" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">周三</text>
+<text x="723" y="350" font-size="12" font-weight="500" fill="#1D6FB8" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">余 8</text>
+<rect x="795" y="290" width="127" height="71" rx="10" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="858" y="314" font-size="13" font-weight="700" fill="#6B7C8F" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">12-31</text>
+<text x="858" y="332" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">周四</text>
+<text x="858" y="350" font-size="12" font-weight="500" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">休</text>
+<rect x="930" y="290" width="127" height="71" rx="10" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="993" y="314" font-size="13" font-weight="700" fill="#22313F" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">01-01</text>
+<text x="993" y="332" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">周五</text>
+<text x="993" y="350" font-size="12" font-weight="500" fill="#1D6FB8" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">余 8</text>
+<line x1="120" y1="372" x2="1056" y2="372" stroke="#1D6FB8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="588.0" y="367" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">7 列页签 936（gap 8）</text>
+<rect x="120" y="386" width="180" height="36" rx="18" fill="#EEF2F6" stroke="#EEF2F6" stroke-width="0"/>
+<rect x="124" y="390" width="86" height="28" rx="14" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="167" y="409" font-size="13" font-weight="700" fill="#1D6FB8" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">上午（余 8）</text>
+<text x="254" y="409" font-size="13" font-weight="400" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">下午（余 8）</text>
+<text x="1056" y="409" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="end" font-family="PingFang SC,Microsoft YaHei,sans-serif">2026-12-28 周一 · 上午 · 余号 8/8（普通号 6 + 加号 2）</text>
+<rect x="120" y="431" width="225" height="84" rx="10" fill="#FFFFFF" stroke="#1D6FB8" stroke-width="1.5"/>
+<text x="232" y="453" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">第 01 号</text>
+<text x="232" y="479" font-size="19" font-weight="700" fill="#1D6FB8" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">08:00</text>
+<text x="232" y="503" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">可约</text>
+<line x1="120" y1="423" x2="345" y2="423" stroke="#1D6FB8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="232.5" y="418" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">225</text>
+<line x1="345" y1="473" x2="357" y2="473" stroke="#1D6FB8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="349" y="477.0" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="start" font-family="ui-monospace,Menlo,monospace">12</text>
+<line x1="108" y1="431" x2="108" y2="515" stroke="#1D6FB8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="82" y="477.0" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="start" font-family="ui-monospace,Menlo,monospace">84</text>
+<rect x="357" y="431" width="225" height="84" rx="10" fill="#FFFFFF" stroke="#1D6FB8" stroke-width="1.5"/>
+<text x="469" y="453" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">第 02 号</text>
+<text x="469" y="479" font-size="19" font-weight="700" fill="#1D6FB8" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">08:30</text>
+<text x="469" y="503" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">可约</text>
+<rect x="594" y="431" width="225" height="84" rx="10" fill="#FFFFFF" stroke="#1D6FB8" stroke-width="1.5"/>
+<text x="706" y="453" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">第 03 号</text>
+<text x="706" y="479" font-size="19" font-weight="700" fill="#1D6FB8" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">09:00</text>
+<text x="706" y="503" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">可约</text>
+<rect x="831" y="431" width="225" height="84" rx="10" fill="#FFFFFF" stroke="#1D6FB8" stroke-width="1.5"/>
+<text x="943" y="453" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">第 04 号</text>
+<text x="943" y="479" font-size="19" font-weight="700" fill="#1D6FB8" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">09:30</text>
+<text x="943" y="503" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">可约</text>
+<rect x="120" y="527" width="225" height="84" rx="10" fill="#FFFFFF" stroke="#1D6FB8" stroke-width="1.5"/>
+<text x="232" y="549" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">第 05 号</text>
+<text x="232" y="575" font-size="19" font-weight="700" fill="#1D6FB8" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">10:00</text>
+<text x="232" y="599" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">可约</text>
+<rect x="357" y="527" width="225" height="84" rx="10" fill="#FFFFFF" stroke="#1D6FB8" stroke-width="1.5"/>
+<text x="469" y="549" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">第 06 号</text>
+<text x="469" y="575" font-size="19" font-weight="700" fill="#1D6FB8" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">10:30</text>
+<text x="469" y="599" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">可约</text>
+<rect x="594" y="527" width="225" height="84" rx="10" fill="#FFFFFF" stroke="#1D6FB8" stroke-width="1.5"/>
+<text x="706" y="549" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">第 07 号</text>
+<text x="706" y="575" font-size="19" font-weight="700" fill="#1D6FB8" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">11:00</text>
+<rect x="668" y="585" width="22" height="18" rx="4" fill="#B26A00" stroke="#B26A00" stroke-width="0"/>
+<text x="679" y="599" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">加</text>
+<text x="716" y="599" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">可约</text>
+<rect x="831" y="527" width="225" height="84" rx="10" fill="#FFFFFF" stroke="#1D6FB8" stroke-width="1.5"/>
+<text x="943" y="549" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">第 08 号</text>
+<text x="943" y="575" font-size="19" font-weight="700" fill="#1D6FB8" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">11:30</text>
+<rect x="905" y="585" width="22" height="18" rx="4" fill="#B26A00" stroke="#B26A00" stroke-width="0"/>
+<text x="916" y="599" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">加</text>
+<text x="953" y="599" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">可约</text>
+<rect x="120" y="620" width="936" height="66" rx="12" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="140" y="658" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">该半天尚有可约号源，无需候补（8 个号源全部约满后才可加入候补）</text>
+<line x1="120" y1="612" x2="1056" y2="612" stroke="#1D6FB8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="588.0" y="607" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">waitlist-bar：全满时显示候补下拉 + 「加入候补（当前第 N 位）」</text>
+<rect x="1080" y="162" width="240" height="300" rx="16" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="1100" y="196" font-size="19" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">号源状态</text>
+<rect x="1100" y="214" width="14" height="14" rx="4" fill="#FFFFFF" stroke="#1D6FB8" stroke-width="1.5"/>
+<text x="1124" y="226" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">可约：点击进入确认页</text>
+<rect x="1100" y="258" width="14" height="14" rx="4" fill="#EEF2F6" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="1124" y="270" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">已满：可加入候补</text>
+<rect x="1100" y="302" width="14" height="14" rx="4" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="1124" y="314" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">停诊：该半天停诊</text>
+<rect x="1100" y="346" width="14" height="14" rx="4" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="1124" y="358" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">已过时：当日 07:30 后</text>
+<text x="1100" y="436" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">带「加」角标为加号（每半天 2 个，位于号序末尾）</text>
+<line x1="1080" y1="154" x2="1320" y2="154" stroke="#1D6FB8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="1200.0" y="149" font-size="12" font-weight="600" fill="#1D6FB8" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">240</text>
+<line x1="120" y1="740" x2="1320" y2="740" stroke="#9FB0C2" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="120" y="782" font-size="18" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">号源四态示例（放大）</text>
+<rect x="120" y="806" width="225" height="84" rx="10" fill="#FFFFFF" stroke="#1D6FB8" stroke-width="1.5"/>
+<text x="232" y="838" font-size="14" font-weight="600" fill="#22313F" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">04 号 · 09:30</text>
+<text x="232" y="866" font-size="15" font-weight="700" fill="#1D6FB8" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">可约</text>
+<text x="120" y="910" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">border 实线 primary / 文字 accent</text>
+<rect x="370" y="806" width="225" height="84" rx="10" fill="#EEF2F6" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="482" y="838" font-size="14" font-weight="600" fill="#22313F" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">03 号 · 09:00</text>
+<text x="482" y="866" font-size="15" font-weight="700" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">已满</text>
+<text x="370" y="910" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">background surface-alt</text>
+<rect x="620" y="806" width="225" height="84" rx="10" fill="#FFFFFF" stroke="#9FB0C2" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="732" y="838" font-size="14" font-weight="600" fill="#22313F" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">02 号 · 下午</text>
+<text x="732" y="866" font-size="15" font-weight="700" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">停诊</text>
+<text x="620" y="910" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">border 虚线 / 不可约不可候补</text>
+<rect x="870" y="806" width="225" height="84" rx="10" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="982" y="838" font-size="14" font-weight="600" fill="#22313F" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">01 号 · 08:00</text>
+<text x="982" y="866" font-size="15" font-weight="700" fill="#6B7C8F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">已过时</text>
+<text x="870" y="910" font-size="12" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">border 虚线（当日 07:30 后）</text>
+<text x="120" y="976" font-size="18" font-weight="700" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">候补与自动补位时序（纯函数，见 waitlist.js）</text>
+<rect x="120" y="1016" width="260" height="40" rx="8" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="250" y="1042" font-size="13" font-weight="600" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">步骤 1</text>
+<line x1="380" y1="1036" x2="420" y2="1036" stroke="#1D6FB8" stroke-width="1.5"/>
+<polygon points="420,1030 432,1036 420,1042" fill="#1D6FB8"/>
+<text x="448" y="1042" font-size="14" font-weight="400" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">8 个号源全部已满</text>
+<rect x="120" y="1068" width="260" height="40" rx="8" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="250" y="1094" font-size="13" font-weight="600" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">步骤 2</text>
+<line x1="380" y1="1088" x2="420" y2="1088" stroke="#1D6FB8" stroke-width="1.5"/>
+<polygon points="420,1082 432,1088 420,1094" fill="#1D6FB8"/>
+<text x="448" y="1094" font-size="14" font-weight="400" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">患者提交候补（同医生限 1 条）</text>
+<rect x="120" y="1120" width="260" height="40" rx="8" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="250" y="1146" font-size="13" font-weight="600" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">步骤 3</text>
+<line x1="380" y1="1140" x2="420" y2="1140" stroke="#1D6FB8" stroke-width="1.5"/>
+<polygon points="420,1134 432,1140 420,1146" fill="#1D6FB8"/>
+<text x="448" y="1146" font-size="14" font-weight="400" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">队列 FIFO：位次 1..n</text>
+<rect x="120" y="1172" width="260" height="40" rx="8" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="250" y="1198" font-size="13" font-weight="600" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">步骤 4</text>
+<line x1="380" y1="1192" x2="420" y2="1192" stroke="#1D6FB8" stroke-width="1.5"/>
+<polygon points="420,1186 432,1192 420,1198" fill="#1D6FB8"/>
+<text x="448" y="1198" font-size="14" font-weight="400" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">任意一人退号 → 号源释放</text>
+<rect x="120" y="1224" width="260" height="40" rx="8" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="250" y="1250" font-size="13" font-weight="600" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">步骤 5</text>
+<line x1="380" y1="1244" x2="420" y2="1244" stroke="#1D6FB8" stroke-width="1.5"/>
+<polygon points="420,1238 432,1244 420,1250" fill="#1D6FB8"/>
+<text x="448" y="1250" font-size="14" font-weight="400" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">队首校验规则：通过 → 生成候补来源预约单；不通过 → dropped 顺延</text>
+<rect x="120" y="1276" width="260" height="40" rx="8" fill="#F7F9FB" stroke="#9FB0C2" stroke-width="1.5"/>
+<text x="250" y="1302" font-size="13" font-weight="600" fill="#22313F" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">步骤 6</text>
+<line x1="380" y1="1296" x2="420" y2="1296" stroke="#1D6FB8" stroke-width="1.5"/>
+<polygon points="420,1290 432,1296 420,1302" fill="#1D6FB8"/>
+<text x="448" y="1302" font-size="14" font-weight="400" fill="#22313F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">队首出队，次位升为第 1 位</text>
+<text x="120" y="1372" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">改约（S3.3）：退旧 + 约新 在同一副本上完成，任一失败整体回滚；改约成功后旧号释放并触发候补补位。</text>
+<text x="120" y="1398" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">退号窗口（S3.2）：now &lt; 就诊日前 1 天 16:00；边界 15:59 可退、16:00 整不可退。</text>
+<text x="120" y="1424" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">当日 07:30（S1.3）：当日全部号序记为已过时，不可预约、不可候补。</text>
+<line x1="0" y1="1480" x2="1440" y2="1480" stroke="#9FB0C2" stroke-width="1"/>
+<text x="120" y="1508" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="start" font-family="PingFang SC,Microsoft YaHei,sans-serif">浔川大学附属医院 · 预约挂号模拟系统（教学演示）</text>
+<text x="1320" y="1508" font-size="13" font-weight="400" fill="#6B7C8F" text-anchor="end" font-family="PingFang SC,Microsoft YaHei,sans-serif">全部医院、医生、就诊人与号源数据均为虚构 · 仅用于教学与评测</text>
+</svg>
